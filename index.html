@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>West Solutions | Caixilharia e Serralharia em Alumínio & PVC</title>
+    <meta name="description" content="West Solutions - Especialistas em caixilharia, serralharia e automatismos em Alumínio & PVC. Janelas, portas, guardas de vidro, estores, gradeamentos e portões feitos à medida.">
+    <meta property="og:title" content="West Solutions | Alumínio & PVC">
+    <meta property="og:description" content="Transformamos ideias em soluções de serralharia de qualidade. Caixilharia, guardas de vidro, estores, gradeamentos, portões e automatismos feitos à medida.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="west_solutions_logo.jpeg">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" type="image/jpeg" href="west_solutions_logo.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-gate"></i>
+                <span>West Solutions</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a class="nav-link active" href="index.html">Início</a>
+                <a class="nav-link" href="servicos.html">Serviços</a>
+                <a class="nav-link" href="galeria.html">Galeria</a>
+                <a class="nav-link" href="sobre.html">Sobre Nós</a>
+                <a class="nav-link" href="contacto.html">Contacto</a>
+                <a class="cta-header-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero hero-home">
+            <div class="page-hero-bg" style="background-image: url('Fotos/c_3%20%281%29.jpeg');"></div>
+            <div class="page-hero-overlay"></div>
+            <div class="container page-hero-content">
+                <div class="hero">
+                    <div class="hero-content">
+                        <span class="hero-eyebrow"><i class="fas fa-bolt"></i> Alumínio & PVC à medida</span>
+                        <h1>Transformamos ideias em <span>soluções de serralharia</span> de qualidade</h1>
+                        <p class="lead">Caixilharia, guardas de vidro, estores, gradeamentos e automatismos pensados para a sua casa ou empresa, do primeiro esboço à instalação final.</p>
+
+                        <div class="hero-features">
+                            <div class="feature-item">
+                                <span class="feature-icon"><i class="fas fa-check"></i></span>
+                                <p>Soluções em Alumínio & PVC para a sua casa ou empresa</p>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon"><i class="fas fa-check"></i></span>
+                                <p>Soluções adaptadas às suas necessidades específicas</p>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon"><i class="fas fa-check"></i></span>
+                                <p>Acabamento perfeito e atenção ao detalhe em cada projeto</p>
+                            </div>
+                        </div>
+
+                        <div class="hero-cta-row">
+                            <a class="cta-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+                            <a class="cta-button-outline" href="servicos.html">Ver Serviços</a>
+                        </div>
+
+                        <div class="hero-badges">
+                            <span class="hero-badge"><i class="fas fa-file-invoice"></i> Orçamento gratuito</span>
+                            <span class="hero-badge"><i class="fas fa-user-check"></i> Atendimento personalizado</span>
+                            <span class="hero-badge"><i class="fas fa-ruler-combined"></i> Feito à medida</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual-photo">
+                        <img src="Fotos/e_2.jpeg" alt="Janela em PVC instalada pela West Solutions">
+                        <div class="floating-card card-top">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <strong>Fundada em 2023</strong>
+                                <span>West Solutions, Lda.</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-bottom">
+                            <i class="fas fa-window-maximize"></i>
+                            <div>
+                                <strong>Caixilharia PVC</strong>
+                                <span>Feito à medida</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats-bar">
+            <div class="container stats-bar-grid">
+                <div class="stat-item">
+                    <h3>2023</h3>
+                    <p>Ano de Fundação</p>
+                </div>
+                <div class="stat-item">
+                    <h3>7</h3>
+                    <p>Serviços Especializados</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Feito à Medida</p>
+                </div>
+                <div class="stat-item">
+                    <h3>PVC/Alu</h3>
+                    <p>Materiais de Qualidade</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="section-light">
+            <div class="container">
+                <span class="section-tag">O que fazemos</span>
+                <h2>Os Nossos Serviços</h2>
+                <p class="section-intro">Oferecemos soluções completas em caixilharia, serralharia e automatismos, adaptadas às necessidades de cada cliente.</p>
+                <div class="services-grid">
+
+                    <div class="service-card reveal" data-delay="0">
+                        <img class="service-card-photo" src="Fotos/e_2.jpeg" alt="Janela em PVC instalada pela West Solutions">
+                        <h3>Caixilharia em PVC & Alumínio</h3>
+                        <p>Janelas e portas que unem conforto, isolamento e durabilidade feitas à medida do seu espaço.</p>
+                    </div>
+
+                    <div class="service-card reveal" data-delay="90">
+                        <img class="service-card-photo" src="Fotos/c_1%20%281%29.jpeg" alt="Guarda-corpos em vidro e alumínio numa escada exterior">
+                        <h3>Guardas e Corrimãos em Vidro</h3>
+                        <p>Guardas e corrimãos em vidro e alumínio para escadas, varandas e terraços, com acabamento moderno.</p>
+                    </div>
+
+                    <div class="service-card reveal" data-delay="180">
+                        <img class="service-card-photo" src="Fotos/b_2.jpeg" alt="Portão automático seccionado instalado pela West Solutions">
+                        <h3>Portões e Automatismos</h3>
+                        <p>Portões de alumínio, seccionados e sistemas de automatização que garantem segurança e comodidade.</p>
+                    </div>
+
+                </div>
+                <div class="section-footer-link">
+                    <a class="cta-button-outline" style="color: var(--primary-color); border-color: var(--primary-color);" href="servicos.html">Ver todos os serviços</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-white">
+            <div class="container">
+                <span class="section-tag">Diferenciais</span>
+                <h2>Porque Escolher a Nossa Empresa</h2>
+                <div class="tech-grid">
+                    <div class="tech-item reveal" data-delay="0">
+                        <div class="tech-number">01</div>
+                        <h3>Equipa Especializada</h3>
+                        <p>Profissionais experientes que garantem execução perfeita e resultados de excelência.</p>
+                    </div>
+
+                    <div class="tech-item reveal" data-delay="60">
+                        <div class="tech-number">02</div>
+                        <h3>Soluções Personalizadas</h3>
+                        <p>Cada projeto é único, feito à medida das suas necessidades.</p>
+                    </div>
+
+                    <div class="tech-item reveal" data-delay="120">
+                        <div class="tech-number">03</div>
+                        <h3>Qualidade Garantida</h3>
+                        <p>Materiais duráveis e acabamentos impecáveis em todos os detalhes.</p>
+                    </div>
+
+                    <div class="tech-item reveal" data-delay="180">
+                        <div class="tech-number">04</div>
+                        <h3>Atendimento Próximo</h3>
+                        <p>Acompanhamento constante, com suporte dedicado e satisfação garantida.</p>
+                    </div>
+
+                    <div class="tech-item reveal" data-delay="240">
+                        <div class="tech-number">05</div>
+                        <h3>Confiança e Segurança</h3>
+                        <p>Projetos realizados com rigor, segurança e total transparência.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-light">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text reveal-left">
+                        <span class="section-tag">Quem somos</span>
+                        <h2>Sobre a West Solutions</h2>
+                        <p>Fundada em 2023, a nossa empresa nasceu com um objetivo claro: transformar ideias em soluções de serralharia de qualidade. Especializamo-nos em Alumínio & PVC, oferecendo produtos feitos à medida para a sua casa ou empresa.</p>
+                        <p>Apesar de sermos recentes, trazemos compromisso, atenção ao detalhe e dedicação a cada projeto — do planeamento até à instalação.</p>
+                        <a class="cta-button-outline" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 0.5rem;" href="sobre.html">Saber mais sobre nós</a>
+                    </div>
+
+                    <div class="about-visual reveal-right">
+                        <blockquote>"Cada solução é pensada para unir qualidade, funcionalidade e estética."</blockquote>
+                        <div class="about-highlights">
+                            <div class="about-highlight">
+                                <i class="fas fa-calendar-check"></i>
+                                <strong>2023</strong>
+                                <span>Ano de fundação</span>
+                            </div>
+                            <div class="about-highlight">
+                                <i class="fas fa-layer-group"></i>
+                                <strong>Alu & PVC</strong>
+                                <span>Especialização</span>
+                            </div>
+                            <div class="about-highlight">
+                                <i class="fas fa-ruler-combined"></i>
+                                <strong>100%</strong>
+                                <span>Feito à medida</span>
+                            </div>
+                            <div class="about-highlight">
+                                <i class="fas fa-handshake"></i>
+                                <strong>Rigor</strong>
+                                <span>E transparência</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-white">
+            <div class="container">
+                <span class="section-tag">Trabalhos Reais</span>
+                <h2>Alguns dos Nossos Projetos</h2>
+                <div class="mini-carousel">
+                    <button class="carousel-arrow carousel-prev" aria-label="Projetos anteriores"><i class="fas fa-chevron-left"></i></button>
+                    <div class="mini-carousel-track">
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/e_1%20%281%29.jpeg" alt="Janela em PVC instalada pela West Solutions">
+                        </div>
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/f_1%20%281%29.jpeg" alt="Porta de entrada instalada pela West Solutions">
+                        </div>
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/c_3%20%282%29.jpeg" alt="Guarda-corpos em vidro numa varanda">
+                        </div>
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/b_2%20%281%29.jpeg" alt="Portão automático seccionado">
+                        </div>
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/d_2%20%281%29.jpeg" alt="Vedação lamelada em alumínio">
+                        </div>
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/b_1%20%281%29.jpeg" alt="Portão pedonal em alumínio lamelado">
+                        </div>
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/d_3.jpeg" alt="Remate de vedação num jardim">
+                        </div>
+                        <div class="mini-carousel-item">
+                            <img src="Fotos/c_3%20%283%29.jpeg" alt="Corrimão branco numa escada exterior ao pôr do sol">
+                        </div>
+                    </div>
+                    <button class="carousel-arrow carousel-next" aria-label="Mais projetos"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="section-footer-link">
+                    <a class="cta-button-outline" style="color: var(--primary-color); border-color: var(--primary-color);" href="galeria.html">Ver galeria completa</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats-bar">
+            <div class="container" style="text-align: center;">
+                <h2 style="color: #fff; margin-bottom: 1rem;">Pronto para começar o seu projeto?</h2>
+                <p style="color: #cbd5e1; max-width: 560px; margin: 0 auto 2rem;">Peça já o seu orçamento gratuito e sem compromisso. Respondemos rapidamente.</p>
+                <a class="cta-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <img src="west_solutions_logo.jpeg" alt="West Solutions" style="height: 46px; border-radius: 6px;">
+                <p>&copy; 2026 West Solutions. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="social-links">
+                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/westsolutionslda/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" aria-label="Contactar via WhatsApp" title="Fale connosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

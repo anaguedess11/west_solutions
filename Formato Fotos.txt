@@ -1,0 +1,7 @@
+a - Mosquiteiras
+b - portões
+c - corrimão
+d - gradeamento
+e - janelas
+f - portas
+g - estores

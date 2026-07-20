@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços | West Solutions</title>
+    <meta name="description" content="Caixilharia em PVC & Alumínio, guardas e corrimãos em vidro, estores, portões e automatismos, gradeamentos, manutenção e soldadura. Conheça todos os serviços da West Solutions.">
+    <meta property="og:title" content="Serviços | West Solutions">
+    <meta property="og:description" content="Conheça todos os serviços de caixilharia e serralharia da West Solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="west_solutions_logo.jpeg">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" type="image/jpeg" href="west_solutions_logo.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-gate"></i>
+                <span>West Solutions</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a class="nav-link" href="index.html">Início</a>
+                <a class="nav-link active" href="servicos.html">Serviços</a>
+                <a class="nav-link" href="galeria.html">Galeria</a>
+                <a class="nav-link" href="sobre.html">Sobre Nós</a>
+                <a class="nav-link" href="contacto.html">Contacto</a>
+                <a class="cta-header-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg" style="background-image: url('Fotos/c_6%20%281%29.jpeg');"></div>
+            <div class="page-hero-overlay"></div>
+            <div class="container page-hero-content">
+                <span class="hero-eyebrow"><i class="fas fa-toolbox"></i> O que fazemos</span>
+                <h1>Os Nossos <span>Serviços</span></h1>
+                <p class="lead">Soluções completas em caixilharia, serralharia e automatismos — da janela da sua casa ao portão da sua empresa, tudo feito à medida.</p>
+            </div>
+        </section>
+
+        <section class="section-light">
+            <div class="container">
+                <div class="services-grid">
+
+                    <div class="service-card service-card-detail reveal" data-delay="0">
+                        <img class="service-card-photo" src="Fotos/e_2.jpeg" alt="Janela em PVC instalada pela West Solutions">
+                        <div class="service-icon">
+                            <i class="fas fa-window-maximize"></i>
+                        </div>
+                        <h3>Caixilharia em PVC & Alumínio</h3>
+                        <p>Janelas e portas que unem conforto, isolamento térmico e acústico, e durabilidade, feitas à medida do seu espaço.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Janelas de abrir, oscilo-batentes e correr</li>
+                            <li><i class="fas fa-check"></i> Portas de entrada e interiores</li>
+                            <li><i class="fas fa-check"></i> Vidro duplo para isolamento</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card service-card-detail reveal" data-delay="90">
+                        <img class="service-card-photo" src="Fotos/c_1%20%281%29.jpeg" alt="Guarda-corpos em vidro e alumínio numa escada exterior">
+                        <div class="service-icon">
+                            <i class="fas fa-vector-square"></i>
+                        </div>
+                        <h3>Guardas e Corrimãos em Vidro</h3>
+                        <p>Guardas e corrimãos em vidro temperado e alumínio para escadas, varandas e terraços, com um acabamento moderno e discreto.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Guardas de varanda e terraço</li>
+                            <li><i class="fas fa-check"></i> Corrimãos de escadas interiores e exteriores</li>
+                            <li><i class="fas fa-check"></i> Vidro temperado de segurança</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card service-card-detail reveal" data-delay="180">
+                        <div class="service-icon">
+                            <i class="fas fa-align-justify"></i>
+                        </div>
+                        <h3>Estores e Redes Mosquiteiras</h3>
+                        <p>Estores elétricos ou manuais e redes mosquiteiras que oferecem conforto, controlo de luz e proteção contra insetos.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Estores de rolo elétricos e manuais</li>
+                            <li><i class="fas fa-check"></i> Redes mosquiteiras fixas e amovíveis</li>
+                            <li><i class="fas fa-check"></i> Automação compatível com o resto da casa</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card service-card-detail reveal" data-delay="0">
+                        <img class="service-card-photo" src="Fotos/b_2.jpeg" alt="Portão automático seccionado instalado pela West Solutions">
+                        <div class="service-icon">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <h3>Portões e Automatismos</h3>
+                        <p>Portões de alumínio, portões seccionados, grades de enrolar e sistemas de automatização que garantem segurança, comodidade e funcionalidade.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Portões de batente e correr automáticos</li>
+                            <li><i class="fas fa-check"></i> Portões pedonais e de garagem</li>
+                            <li><i class="fas fa-check"></i> Comandos e sensores de segurança</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card service-card-detail reveal" data-delay="90">
+                        <img class="service-card-photo" src="Fotos/d_2%20%281%29.jpeg" alt="Vedação lamelada em alumínio">
+                        <div class="service-icon">
+                            <i class="fas fa-table-cells-large"></i>
+                        </div>
+                        <h3>Gradeamentos e Estruturas Metálicas</h3>
+                        <p>Gradeamentos, vedações lameladas e estruturas metálicas resistentes e personalizadas para o seu jardim ou propriedade.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Vedações lameladas em alumínio</li>
+                            <li><i class="fas fa-check"></i> Gradeamentos de proteção</li>
+                            <li><i class="fas fa-check"></i> Estruturas metálicas à medida</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card service-card-detail reveal" data-delay="180">
+                        <div class="service-icon">
+                            <i class="fas fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3>Manutenção e Reparações</h3>
+                        <p>Serviços de manutenção e reparação de caixilharia, portões, estores e automatismos, para que tudo continue a funcionar na perfeição.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Afinação de janelas e portas</li>
+                            <li><i class="fas fa-check"></i> Reparação de automatismos</li>
+                            <li><i class="fas fa-check"></i> Substituição de peças e vidros</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card service-card-detail reveal" data-delay="0">
+                        <div class="service-icon">
+                            <i class="fas fa-helmet-safety"></i>
+                        </div>
+                        <h3>Trabalhos de Soldadura</h3>
+                        <p>Serviços de soldadura para diferentes aplicações em metal, com o rigor técnico que cada estrutura exige.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Soldadura de estruturas metálicas</li>
+                            <li><i class="fas fa-check"></i> Reforços e reparações em ferro e alumínio</li>
+                            <li><i class="fas fa-check"></i> Trabalhos à medida do projeto</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section-white">
+            <div class="container">
+                <span class="section-tag">Como trabalhamos</span>
+                <h2>Do Primeiro Contacto à Instalação</h2>
+                <p class="section-intro">Um processo simples e transparente, para que saiba sempre o que esperar em cada etapa do seu projeto.</p>
+                <div class="process-grid">
+                    <div class="process-step reveal" data-delay="0">
+                        <div class="step-number">1</div>
+                        <h3>Contacto e Visita</h3>
+                        <p>Entra em contacto connosco e agendamos uma visita ao local para avaliar o espaço e as suas necessidades.</p>
+                    </div>
+                    <div class="process-step reveal" data-delay="90">
+                        <div class="step-number">2</div>
+                        <h3>Orçamento Gratuito</h3>
+                        <p>Elaboramos um orçamento detalhado e sem compromisso, adaptado ao seu projeto.</p>
+                    </div>
+                    <div class="process-step reveal" data-delay="180">
+                        <div class="step-number">3</div>
+                        <h3>Produção</h3>
+                        <p>Fabricamos as suas soluções em PVC, Alumínio ou Ferro com rigor e materiais de qualidade.</p>
+                    </div>
+                    <div class="process-step reveal" data-delay="270">
+                        <div class="step-number">4</div>
+                        <h3>Instalação</h3>
+                        <p>A nossa equipa instala tudo com cuidado, pontualidade e atenção ao detalhe.</p>
+                    </div>
+                    <div class="process-step reveal" data-delay="360">
+                        <div class="step-number">5</div>
+                        <h3>Acompanhamento</h3>
+                        <p>Continuamos disponíveis após a instalação para manutenção e esclarecimento de dúvidas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats-bar">
+            <div class="container" style="text-align: center;">
+                <h2 style="color: #fff; margin-bottom: 1rem;">Vamos falar sobre o seu projeto?</h2>
+                <p style="color: #cbd5e1; max-width: 560px; margin: 0 auto 2rem;">Peça já o seu orçamento gratuito e sem compromisso.</p>
+                <a class="cta-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <img src="west_solutions_logo.jpeg" alt="West Solutions" style="height: 46px; border-radius: 6px;">
+                <p>&copy; 2026 West Solutions. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="social-links">
+                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/westsolutionslda/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" aria-label="Contactar via WhatsApp" title="Fale connosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

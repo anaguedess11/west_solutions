@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | West Solutions</title>
+    <meta name="description" content="Entre em contacto com a West Solutions para pedir um orçamento gratuito de caixilharia, serralharia ou automatismos em Alumínio & PVC.">
+    <meta property="og:title" content="Contacto | West Solutions">
+    <meta property="og:description" content="Peça já o seu orçamento gratuito e sem compromisso.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="west_solutions_logo.jpeg">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" type="image/jpeg" href="west_solutions_logo.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-gate"></i>
+                <span>West Solutions</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a class="nav-link" href="index.html">Início</a>
+                <a class="nav-link" href="servicos.html">Serviços</a>
+                <a class="nav-link" href="galeria.html">Galeria</a>
+                <a class="nav-link" href="sobre.html">Sobre Nós</a>
+                <a class="nav-link active" href="contacto.html">Contacto</a>
+                <a class="cta-header-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg" style="background-image: url('Fotos/b_1%20%282%29.jpeg');"></div>
+            <div class="page-hero-overlay"></div>
+            <div class="container page-hero-content">
+                <span class="hero-eyebrow"><i class="fas fa-comments"></i> Fale connosco</span>
+                <h1>Entre em <span>Contacto</span></h1>
+                <p class="lead">Peça já o seu orçamento gratuito e sem compromisso. Respondemos o mais rápido possível.</p>
+            </div>
+        </section>
+
+        <section class="section-white">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info reveal-left">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Rua da Guerra <br>Peninsular, nº 44 <br>Pavilhão C <br>2530-787 Toledo LNH</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p>+ 351 925 196 322<br>+ 351 911 722 862</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>westsolutions@sapo.pt</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horário</h4>
+                                <p>2ª a 6ª Feira das:<br>08:00 horas às 17:00 horas <br>Período de almoço:<br>13:00 horas às 14:00 horas</p>
+                            </div>
+                        </div>
+
+                        <div class="map-wrapper">
+                            <iframe
+                                src="https://www.google.com/maps?q=Rua%20da%20Guerra%20Peninsular%2C%2044%2C%202530-787%20Toledo%20LNH&output=embed"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Localização West Solutions"></iframe>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal-right" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="nome" placeholder="Seu Nome" aria-label="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Seu Email" aria-label="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="assunto" placeholder="Assunto" aria-label="Assunto" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="mensagem" placeholder="Sua Mensagem" aria-label="Sua Mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <img src="west_solutions_logo.jpeg" alt="West Solutions" style="height: 46px; border-radius: 6px;">
+                <p>&copy; 2026 West Solutions. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="social-links">
+                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/westsolutionslda/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" aria-label="Contactar via WhatsApp" title="Fale connosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
