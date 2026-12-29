@@ -94,7 +94,7 @@
             let play;
             let stop = () => {
                 stopTimers();
-                scene.classList.remove('is-open', 'is-tilt', 'is-swing', 'is-moving');
+                scene.classList.remove('is-open', 'is-tilt', 'is-swing', 'is-swing-phase', 'is-moving');
             };
 
             if (product === 'janelas') {
@@ -103,10 +103,14 @@
                     void scene.offsetWidth;
                     const type = scene.dataset.type;
                     if (type === 'oscilo') {
+                        // 1) bascula pelo fundo e fecha; 2) só depois de fechada abre como batente,
+                        //    sempre pela dobradiça lateral (o eixo não muda a meio do movimento)
                         at(300, () => scene.classList.add('is-tilt'));
                         at(1900, () => scene.classList.remove('is-tilt'));
-                        at(2700, () => scene.classList.add('is-swing'));
-                        at(4500, () => scene.classList.remove('is-swing'));
+                        at(3300, () => scene.classList.add('is-swing-phase'));
+                        at(3350, () => scene.classList.add('is-swing'));
+                        at(5100, () => scene.classList.remove('is-swing'));
+                        at(6500, () => scene.classList.remove('is-swing-phase'));
                     } else {
                         at(300, () => scene.classList.add('is-open'));
                         at(type === 'fixa' ? 2000 : 2900, () => scene.classList.remove('is-open'));
@@ -180,8 +184,10 @@
 
             swatches.forEach(sw => sw.addEventListener('click', () => {
                 swatches.forEach(s => s.setAttribute('aria-pressed', String(s === sw)));
-                scene.style.setProperty(group.dataset.var || '--frame', sw.dataset.color);
-                scene.dataset.wood = sw.dataset.wood === 'true' ? 'true' : 'false';
+                if (!sw.dataset.ral) {
+                    scene.style.setProperty(group.dataset.var || '--frame', sw.dataset.color);
+                    scene.dataset.wood = sw.dataset.wood === 'true' ? 'true' : 'false';
+                }
                 if (colorName) colorName.textContent = sw.dataset.name;
             }));
 

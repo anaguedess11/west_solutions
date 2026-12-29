@@ -874,6 +874,29 @@ main {
     position: relative;
 }
 
+.swatch--ral {
+    background: conic-gradient(#b83a2e, #d9822b, #e3c13b, #4d9a55, #2f6fa8, #6d4b9c, #b83a2e);
+}
+
+.swatch--ral::before {
+    content: "RAL";
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .55);
+}
+
+.cfg-note {
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--ink-soft);
+}
+
 .swatch[aria-pressed="true"]::after {
     content: "";
     position: absolute;
@@ -1048,7 +1071,7 @@ main {
     border-width: 14px 14px 18px 14px;
     background: transparent;
     box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .1), 0 1px 0 rgba(0, 0, 0, .05);
-    perspective: 900px;
+    perspective: 1700px;
     perspective-origin: 50% 50%;
 }
 
@@ -1129,12 +1152,12 @@ main {
 .scene[data-type="batente"] .sash--right { transform-origin: right center; }
 
 .scene[data-type="batente"].is-open .sash--left {
-    transform: rotateY(62deg);
+    transform: rotateY(-62deg);
     box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), inset 0 0 0 1px rgba(0, 0, 0, .12), 18px 10px 30px rgba(0, 0, 0, .22);
 }
 
 .scene[data-type="batente"].is-open .sash--right {
-    transform: rotateY(-62deg);
+    transform: rotateY(62deg);
     box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), inset 0 0 0 1px rgba(0, 0, 0, .12), -18px 10px 30px rgba(0, 0, 0, .22);
 }
 
@@ -1147,9 +1170,12 @@ main {
     box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), inset 0 0 0 1px rgba(0, 0, 0, .12), 0 14px 24px rgba(0, 0, 0, .2);
 }
 
-.scene[data-type="oscilo"].is-swing .sash--left {
+.scene[data-type="oscilo"].is-swing-phase .sash--left {
     transform-origin: left center;
-    transform: rotateY(66deg);
+}
+
+.scene[data-type="oscilo"].is-swing .sash--left {
+    transform: rotateY(-52deg);
     box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), inset 0 0 0 1px rgba(0, 0, 0, .12), 18px 10px 30px rgba(0, 0, 0, .22);
 }
 
