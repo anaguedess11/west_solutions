@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | West Solutions</title>
+    <meta name="description" content="Fotografias e vídeos de projetos reais da West Solutions: janelas, portas, guardas, portões, gradeamentos, estores e mosquiteiras.">
+    <meta property="og:title" content="Projetos | West Solutions">
+    <meta property="og:description" content="Fotografias e vídeos de projetos reais da West Solutions: janelas, portas, guardas, portões, gradeamentos, estores e mosquiteiras.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/hero-arquitetura.jpg">
+    <meta name="theme-color" content="#2a2f33">
+    <link rel="icon" type="image/png" href="img/logo-icone.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+    <header class="header header--overlay">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="West Solutions, página inicial">
+                <img class="brand-dark" src="img/logo.png" alt="West Solutions, Alumínio e PVC" width="943" height="214">
+                <img class="brand-light" src="img/logo-branco.png" alt="" width="943" height="214">
+            </a>
+            <nav class="nav" aria-label="Principal">
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="projetos.html" aria-current="page">Projetos</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="header-actions">
+                <a class="header-phone" href="tel:+351925196322"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg> 925 196 322</a>
+                <a class="btn btn--solid" href="contacto.html#orcamento" onclick="acaoPedirOrcamento(event)">Pedir orçamento</a>
+            </div>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a class="mobile-link" href="index.html">Início<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="servicos.html">Serviços<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="projetos.html" aria-current="page">Projetos<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="sobre.html">Sobre nós<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="contacto.html">Contacto<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <div class="btn-row">
+            <a class="btn btn--solid" href="contacto.html#orcamento">Pedir orçamento</a>
+            <a class="btn" href="tel:+351925196322"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg> Ligar</a>
+        </div>
+    </div>
+
+    <main id="conteudo">
+        <section class="page-hero">
+            <img src="Fotos/b_2.jpeg" alt="Portão seccionado instalado pela West Solutions" fetchpriority="high">
+            <div class="container">
+                <span class="eyebrow">Projetos</span>
+                <h1>Trabalhos reais, feitos pela nossa equipa</h1>
+            </div>
+        </section>
+
+        <nav class="breadcrumb" aria-label="Localização">
+            <div class="container">
+                <ol>
+                    <li><a href="index.html">Início</a></li>
+                    <li aria-current="page">Projetos</li>
+                </ol>
+            </div>
+        </nav>
+
+        <section class="section section--tight-top" aria-labelledby="galeria-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Obras realizadas</span>
+                    <h2 class="h2 h2--wide" id="galeria-title">Uma seleção dos nossos projetos</h2>
+                    <p class="lead">Organizados por tipo de trabalho. Toque numa imagem para ver todas as fotografias e vídeos de cada projeto.</p>
+                </div>
+                <div class="filters" aria-label="Filtrar projetos">
+                    <button class="filter" type="button" data-filter="todos" aria-pressed="true">Todos<sup>26</sup></button>
+                    <button class="filter" type="button" data-filter="mosquiteiras" aria-pressed="false">Redes mosquiteiras<sup>5</sup></button>
+                    <button class="filter" type="button" data-filter="portoes" aria-pressed="false">Portões e automatismos<sup>3</sup></button>
+                    <button class="filter" type="button" data-filter="guardas" aria-pressed="false">Guardas e corrimãos<sup>7</sup></button>
+                    <button class="filter" type="button" data-filter="gradeamentos" aria-pressed="false">Gradeamentos e vedações<sup>4</sup></button>
+                    <button class="filter" type="button" data-filter="janelas" aria-pressed="false">Janelas<sup>4</sup></button>
+                    <button class="filter" type="button" data-filter="portas" aria-pressed="false">Portas<sup>2</sup></button>
+                    <button class="filter" type="button" data-filter="estores" aria-pressed="false">Estores<sup>1</sup></button>
+                </div>
+                <div class="gallery">
+                <button class="gallery-item fade" type="button" data-cat="mosquiteiras" data-media='["video/projetos/a_1-1.mp4", "video/projetos/a_1-2.mp4"]' data-title="Rede mosquiteira em funcionamento">
+                    <div class="card-media" data-count="2 vídeos"><img src="img/projetos/a_1-1.jpg" alt="Rede mosquiteira em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Redes mosquiteiras</span>
+                    <span class="gallery-title">Rede mosquiteira em funcionamento</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="mosquiteiras" data-media='["video/projetos/a_2-1.mp4", "video/projetos/a_2-2.mp4", "video/projetos/a_2-3.mp4"]' data-title="Rede mosquiteira em funcionamento">
+                    <div class="card-media" data-count="3 vídeos"><img src="img/projetos/a_2-1.jpg" alt="Rede mosquiteira em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Redes mosquiteiras</span>
+                    <span class="gallery-title">Rede mosquiteira em funcionamento</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="mosquiteiras" data-media='["video/projetos/a_3-1.mp4", "video/projetos/a_3-2.mp4", "video/projetos/a_3-3.mp4"]' data-title="Rede mosquiteira em funcionamento">
+                    <div class="card-media" data-count="3 vídeos"><img src="img/projetos/a_3-1.jpg" alt="Rede mosquiteira em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Redes mosquiteiras</span>
+                    <span class="gallery-title">Rede mosquiteira em funcionamento</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="mosquiteiras" data-media='["video/projetos/a_4.mp4"]' data-title="Rede mosquiteira em funcionamento">
+                    <div class="card-media" data-count="1 vídeo"><img src="img/projetos/a_4.jpg" alt="Rede mosquiteira em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Redes mosquiteiras</span>
+                    <span class="gallery-title">Rede mosquiteira em funcionamento</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="mosquiteiras" data-media='["video/projetos/a_5.mp4"]' data-title="Rede mosquiteira em funcionamento">
+                    <div class="card-media" data-count="1 vídeo"><img src="img/projetos/a_5.jpg" alt="Rede mosquiteira em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Redes mosquiteiras</span>
+                    <span class="gallery-title">Rede mosquiteira em funcionamento</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="portoes" data-media='["Fotos/b_1%20%281%29.jpeg", "Fotos/b_1%20%282%29.jpeg", "Fotos/b_1%20%283%29.jpeg", "Fotos/b_1%20%284%29.jpeg", "Fotos/b_1%20%285%29.jpeg", "Fotos/b_1%20%286%29.jpeg", "Fotos/b_1%20%287%29.jpeg", "Fotos/b_1%20%288%29.jpeg"]' data-title="Portão pedonal em alumínio lamelado branco">
+                    <div class="card-media" data-count="8 fotografias"><img src="img/projetos/b_1-1.jpg" alt="Portão pedonal em alumínio lamelado branco" loading="lazy"></div>
+                    <span class="card-kicker">Portões e automatismos</span>
+                    <span class="gallery-title">Portão pedonal em alumínio lamelado branco</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="portoes" data-media='["Fotos/b_2.jpeg", "Fotos/b_2%20%281%29.jpeg", "Fotos/b_2%20%282%29.jpeg", "Fotos/b_2%20%283%29.jpeg"]' data-title="Portão automático seccionado branco">
+                    <div class="card-media" data-count="4 fotografias"><img src="img/projetos/b_2.jpg" alt="Portão automático seccionado branco" loading="lazy"></div>
+                    <span class="card-kicker">Portões e automatismos</span>
+                    <span class="gallery-title">Portão automático seccionado branco</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="portoes" data-media='["video/projetos/b_3-1.mp4", "video/projetos/b_3-2.mp4", "video/projetos/b_3-3.mp4", "video/projetos/b_3-4.mp4"]' data-title="Portão automático em funcionamento">
+                    <div class="card-media" data-count="4 vídeos"><img src="img/projetos/b_3-1.jpg" alt="Portão automático em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Portões e automatismos</span>
+                    <span class="gallery-title">Portão automático em funcionamento</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="guardas" data-media='["Fotos/c_1%20%281%29.jpeg", "Fotos/c_1%20%282%29.jpeg", "Fotos/c_1%20%283%29.jpeg", "Fotos/c_1%20%284%29.jpeg", "Fotos/c_1%20%285%29.jpeg", "Fotos/c_1%20%286%29.jpeg", "Fotos/c_1%20%287%29.jpeg", "Fotos/c_1%20%288%29.jpeg", "Fotos/c_1%20%289%29.jpeg", "Fotos/c_1%20%2810%29.jpeg", "Fotos/c_1%20%2811%29.jpeg", "Fotos/c_1%20%2812%29.jpeg", "Fotos/c_1%20%2813%29.jpeg", "Fotos/c_1%20%2814%29.jpeg", "Fotos/c_1%20%2815%29.jpeg", "Fotos/c_1%20%2816%29.jpeg", "Fotos/c_1%20%2817%29.jpeg", "Fotos/c_1%20%2818%29.jpeg"]' data-title="Guarda-corpos em vidro e alumínio">
+                    <div class="card-media" data-count="18 fotografias"><img src="img/projetos/c_1-1.jpg" alt="Guarda-corpos em vidro e alumínio" loading="lazy"></div>
+                    <span class="card-kicker">Guardas e corrimãos</span>
+                    <span class="gallery-title">Guarda-corpos em vidro e alumínio</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="guardas" data-media='["Fotos/c_2%20%281%29.jpeg", "Fotos/c_2%20%282%29.jpeg", "Fotos/c_2%20%283%29.jpeg", "Fotos/c_2%20%284%29.jpeg", "Fotos/c_2%20%285%29.jpeg", "Fotos/c_2%20%286%29.jpeg", "Fotos/c_2%20%287%29.jpeg"]' data-title="Corrimão interior em alumínio">
+                    <div class="card-media" data-count="7 fotografias"><img src="img/projetos/c_2-1.jpg" alt="Corrimão interior em alumínio" loading="lazy"></div>
+                    <span class="card-kicker">Guardas e corrimãos</span>
+                    <span class="gallery-title">Corrimão interior em alumínio</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="guardas" data-media='["Fotos/c_3%20%281%29.jpeg", "Fotos/c_3%20%282%29.jpeg", "Fotos/c_3%20%283%29.jpeg", "Fotos/c_3%20%284%29.jpeg"]' data-title="Guarda de varanda branca">
+                    <div class="card-media" data-count="4 fotografias"><img src="img/projetos/c_3-1.jpg" alt="Guarda de varanda branca" loading="lazy"></div>
+                    <span class="card-kicker">Guardas e corrimãos</span>
+                    <span class="gallery-title">Guarda de varanda branca</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="guardas" data-media='["Fotos/c_4%20%281%29.jpeg", "Fotos/c_4%20%282%29.jpeg", "Fotos/c_4%20%283%29.jpeg"]' data-title="Fabrico de guarda em alumínio">
+                    <div class="card-media" data-count="3 fotografias"><img src="img/projetos/c_4-1.jpg" alt="Fabrico de guarda em alumínio" loading="lazy"></div>
+                    <span class="card-kicker">Guardas e corrimãos</span>
+                    <span class="gallery-title">Fabrico de guarda em alumínio</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="guardas" data-media='["Fotos/c_5%20%281%29.jpeg", "Fotos/c_5%20%282%29.jpeg"]' data-title="Corrimão em escada de mármore">
+                    <div class="card-media" data-count="2 fotografias"><img src="img/projetos/c_5-1.jpg" alt="Corrimão em escada de mármore" loading="lazy"></div>
+                    <span class="card-kicker">Guardas e corrimãos</span>
+                    <span class="gallery-title">Corrimão em escada de mármore</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="guardas" data-media='["Fotos/c_6%20%281%29.jpeg", "Fotos/c_6%20%282%29.jpeg"]' data-title="Guarda de varanda">
+                    <div class="card-media" data-count="2 fotografias"><img src="img/projetos/c_6-1.jpg" alt="Guarda de varanda" loading="lazy"></div>
+                    <span class="card-kicker">Guardas e corrimãos</span>
+                    <span class="gallery-title">Guarda de varanda</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="guardas" data-media='["Fotos/c_7.jpeg"]' data-title="Fabrico de estrutura em alumínio">
+                    <div class="card-media" data-count="1 fotografia"><img src="img/projetos/c_7.jpg" alt="Fabrico de estrutura em alumínio" loading="lazy"></div>
+                    <span class="card-kicker">Guardas e corrimãos</span>
+                    <span class="gallery-title">Fabrico de estrutura em alumínio</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="gradeamentos" data-media='["Fotos/d_1%20%281%29.jpeg", "Fotos/d_1%20%282%29.jpeg", "Fotos/d_1%20%283%29.jpeg"]' data-title="Vedação lamelada castanha">
+                    <div class="card-media" data-count="3 fotografias"><img src="img/projetos/d_1-1.jpg" alt="Vedação lamelada castanha" loading="lazy"></div>
+                    <span class="card-kicker">Gradeamentos e vedações</span>
+                    <span class="gallery-title">Vedação lamelada castanha</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="gradeamentos" data-media='["Fotos/d_2%20%281%29.jpeg", "Fotos/d_2%20%282%29.jpeg", "Fotos/d_2%20%283%29.jpeg", "Fotos/d_2%20%284%29.jpeg", "Fotos/d_2%20%285%29.jpeg", "Fotos/d_2%20%286%29.jpeg", "Fotos/d_2%20%287%29.jpeg", "Fotos/d_2%20%288%29.jpeg"]' data-title="Vedação lamelada verde com portão">
+                    <div class="card-media" data-count="8 fotografias"><img src="img/projetos/d_2-1.jpg" alt="Vedação lamelada verde com portão" loading="lazy"></div>
+                    <span class="card-kicker">Gradeamentos e vedações</span>
+                    <span class="gallery-title">Vedação lamelada verde com portão</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="gradeamentos" data-media='["Fotos/d_3.jpeg"]' data-title="Remate de vedação em jardim">
+                    <div class="card-media" data-count="1 fotografia"><img src="img/projetos/d_3.jpg" alt="Remate de vedação em jardim" loading="lazy"></div>
+                    <span class="card-kicker">Gradeamentos e vedações</span>
+                    <span class="gallery-title">Remate de vedação em jardim</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="gradeamentos" data-media='["video/projetos/d_4-1.mp4", "video/projetos/d_4-2.mp4"]' data-title="Gradeamento em funcionamento">
+                    <div class="card-media" data-count="2 vídeos"><img src="img/projetos/d_4-1.jpg" alt="Gradeamento em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Gradeamentos e vedações</span>
+                    <span class="gallery-title">Gradeamento em funcionamento</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="janelas" data-media='["Fotos/e_1%20%281%29.jpeg", "Fotos/e_1%20%282%29.jpeg"]' data-title="Janela em PVC de casa de banho">
+                    <div class="card-media" data-count="2 fotografias"><img src="img/projetos/e_1-1.jpg" alt="Janela em PVC de casa de banho" loading="lazy"></div>
+                    <span class="card-kicker">Janelas</span>
+                    <span class="gallery-title">Janela em PVC de casa de banho</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="janelas" data-media='["Fotos/e_2.jpeg"]' data-title="Janela dupla em PVC branco">
+                    <div class="card-media" data-count="1 fotografia"><img src="img/projetos/e_2.jpg" alt="Janela dupla em PVC branco" loading="lazy"></div>
+                    <span class="card-kicker">Janelas</span>
+                    <span class="gallery-title">Janela dupla em PVC branco</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="janelas" data-media='["Fotos/e_3%20%281%29.jpeg", "Fotos/e_3%20%282%29.jpeg"]' data-title="Janela em PVC branco">
+                    <div class="card-media" data-count="2 fotografias"><img src="img/projetos/e_3-1.jpg" alt="Janela em PVC branco" loading="lazy"></div>
+                    <span class="card-kicker">Janelas</span>
+                    <span class="gallery-title">Janela em PVC branco</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="janelas" data-media='["Fotos/e_4.jpeg"]' data-title="Janela em PVC com acabamento madeira">
+                    <div class="card-media" data-count="1 fotografia"><img src="img/projetos/e_4.jpg" alt="Janela em PVC com acabamento madeira" loading="lazy"></div>
+                    <span class="card-kicker">Janelas</span>
+                    <span class="gallery-title">Janela em PVC com acabamento madeira</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="portas" data-media='["Fotos/f_1%20%281%29.jpeg", "Fotos/f_1%20%282%29.jpeg"]' data-title="Porta de entrada cinza">
+                    <div class="card-media" data-count="2 fotografias"><img src="img/projetos/f_1-1.jpg" alt="Porta de entrada cinza" loading="lazy"></div>
+                    <span class="card-kicker">Portas</span>
+                    <span class="gallery-title">Porta de entrada cinza</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="portas" data-media='["Fotos/f_2.jpeg"]' data-title="Porta de entrada branca com vidro">
+                    <div class="card-media" data-count="1 fotografia"><img src="img/projetos/f_2.jpg" alt="Porta de entrada branca com vidro" loading="lazy"></div>
+                    <span class="card-kicker">Portas</span>
+                    <span class="gallery-title">Porta de entrada branca com vidro</span>
+                </button>
+                <button class="gallery-item fade" type="button" data-cat="estores" data-media='["video/projetos/g_1.mp4"]' data-title="Estore em funcionamento">
+                    <div class="card-media" data-count="1 vídeo"><img src="img/projetos/g_1.jpg" alt="Estore em funcionamento" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+                    <span class="card-kicker">Estores</span>
+                    <span class="gallery-title">Estore em funcionamento</span>
+                </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" aria-labelledby="cta-title">
+            <div class="container">
+                <div>
+                    <h2 class="h2 h2--wide" id="cta-title">Tem um projeto em mente?</h2>
+                    <p class="lead">Conte-nos o que procura, ajudamos a encontrar a solução mais adequada às suas necessidades.</p>
+                </div>
+                <div class="btn-row">
+                    <a class="btn btn--solid" href="contacto.html#orcamento" onclick="acaoPedirOrcamento(event)">Pedir orçamento <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                    <a class="btn" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="ico ico--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <img src="img/logo-branco.png" alt="West Solutions, Alumínio e PVC" width="943" height="214" loading="lazy">
+                <p>Caixilharia, serralharia e automatismos em alumínio e PVC, feitos à medida, em todo o país.</p>
+            </div>
+            <div>
+                <h3>Contactos</h3>
+                <ul>
+                    <li><a href="tel:+351925196322">+351 925 196 322</a></li>
+                    <li><a href="tel:+351911722862">+351 911 722 862</a></li>
+                    <li><a href="mailto:westsolutions@sapo.pt">westsolutions@sapo.pt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Morada e horário</h3>
+                <ul>
+                    <li>Rua da Guerra Peninsular, nº 44, Pavilhão C<br>2530-787 Toledo, Lourinhã</li>
+                    <li>Segunda a sexta, 08:00–17:00<br>Almoço 13:00–14:00</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Navegação</h3>
+                <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="projetos.html">Projetos</a></li>
+                        <li><a href="sobre.html">Sobre nós</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>&copy; 2026 West Solutions, Lda. Todos os direitos reservados.</span>
+            <a class="social" href="https://www.instagram.com/westsolutionslda/" target="_blank" rel="noopener"><svg class="ico--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg> Instagram</a>
+        </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar connosco pelo WhatsApp">
+        <svg class="ico--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

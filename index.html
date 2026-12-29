@@ -3,305 +3,425 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>West Solutions | Caixilharia e Serralharia em Alumínio & PVC</title>
-    <meta name="description" content="West Solutions - Especialistas em caixilharia, serralharia e automatismos em Alumínio & PVC. Janelas, portas, guardas de vidro, estores, gradeamentos e portões feitos à medida.">
-    <meta property="og:title" content="West Solutions | Alumínio & PVC">
-    <meta property="og:description" content="Transformamos ideias em soluções de serralharia de qualidade. Caixilharia, guardas de vidro, estores, gradeamentos, portões e automatismos feitos à medida.">
+    <title>West Solutions | Caixilharia e serralharia em alumínio e PVC</title>
+    <meta name="description" content="Janelas, portas, guardas em vidro, estores, portões e gradeamentos em alumínio e PVC, feitos à medida. Orçamento gratuito, em todo o país.">
+    <meta property="og:title" content="West Solutions | Caixilharia e serralharia em alumínio e PVC">
+    <meta property="og:description" content="Janelas, portas, guardas em vidro, estores, portões e gradeamentos em alumínio e PVC, feitos à medida. Orçamento gratuito, em todo o país.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="west_solutions_logo.jpeg">
-    <meta name="theme-color" content="#0f172a">
-    <link rel="icon" type="image/jpeg" href="west_solutions_logo.jpeg">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta property="og:image" content="img/hero-arquitetura.jpg">
+    <meta name="theme-color" content="#2a2f33">
+    <link rel="icon" type="image/png" href="img/logo-icone.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O orçamento é gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O orçamento é gratuito e sem compromisso. Pode pedi-lo pelo formulário, por telefone ou pelo WhatsApp."}}, {"@type": "Question", "name": "Em que zonas trabalham?", "acceptedAnswer": {"@type": "Answer", "text": "Trabalhamos em todo o país. Indique a localidade da obra no pedido de orçamento e combinamos a visita ao local."}}, {"@type": "Question", "name": "PVC ou alumínio: qual devo escolher?", "acceptedAnswer": {"@type": "Answer", "text": "O PVC isola muito bem do frio, do calor e do ruído, precisa de pouca manutenção e tem um custo mais contido. O alumínio é mais resistente e permite perfis mais finos, grandes vãos envidraçados e uma enorme variedade de cores. Os dois dão excelentes resultados: na visita ajudamos a escolher o mais indicado para a sua casa e para o seu orçamento."}}, {"@type": "Question", "name": "Fazem a medição no local?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Antes de produzir, deslocamo-nos à obra para avaliar o espaço e tirar as medidas exatas. Cada solução é feita à medida."}}, {"@type": "Question", "name": "Substituir as janelas obriga a fazer obras?", "acceptedAnswer": {"@type": "Answer", "text": "Na maioria dos casos a substituição é feita sem grandes obras de alvenaria. Na visita avaliamos o estado dos vãos e explicamos o que é necessário em cada caso."}}, {"@type": "Question", "name": "Quanto tempo demora um trabalho?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do tipo de solução, das quantidades e dos materiais escolhidos. O prazo de produção e de instalação fica indicado no orçamento, para saber sempre com o que pode contar."}}, {"@type": "Question", "name": "Os trabalhos têm garantia?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, os nossos trabalhos têm garantia. E depois da instalação continuamos disponíveis para manutenção, afinações e qualquer dúvida."}}, {"@type": "Question", "name": "Também fazem manutenção e reparações?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Fazemos afinação de janelas e portas, reparação de automatismos de portões e estores e substituição de peças e vidros."}}]}</script>
 </head>
 <body>
-    <header class="header">
-        <div class="header-content">
-            <a href="index.html" class="logo">
-                <i class="fas fa-gate"></i>
-                <span>West Solutions</span>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+    <header class="header header--overlay">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="West Solutions, página inicial">
+                <img class="brand-dark" src="img/logo.png" alt="West Solutions, Alumínio e PVC" width="943" height="214">
+                <img class="brand-light" src="img/logo-branco.png" alt="" width="943" height="214">
             </a>
-
-            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <nav class="nav-menu" id="navMenu">
-                <a class="nav-link active" href="index.html">Início</a>
-                <a class="nav-link" href="servicos.html">Serviços</a>
-                <a class="nav-link" href="galeria.html">Galeria</a>
-                <a class="nav-link" href="sobre.html">Sobre Nós</a>
-                <a class="nav-link" href="contacto.html">Contacto</a>
-                <a class="cta-header-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+            <nav class="nav" aria-label="Principal">
+                <a href="index.html" aria-current="page">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="contacto.html">Contacto</a>
             </nav>
+            <div class="header-actions">
+                <a class="header-phone" href="tel:+351925196322"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg> 925 196 322</a>
+                <a class="btn btn--solid" href="contacto.html#orcamento" onclick="acaoPedirOrcamento(event)">Pedir orçamento</a>
+            </div>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
-    <main>
-        <section class="page-hero hero-home">
-            <div class="page-hero-bg" style="background-image: url('Fotos/c_3%20%281%29.jpeg');"></div>
-            <div class="page-hero-overlay"></div>
-            <div class="container page-hero-content">
-                <div class="hero">
-                    <div class="hero-content">
-                        <span class="hero-eyebrow"><i class="fas fa-bolt"></i> Alumínio & PVC à medida</span>
-                        <h1>Transformamos ideias em <span>soluções de serralharia</span> de qualidade</h1>
-                        <p class="lead">Caixilharia, guardas de vidro, estores, gradeamentos e automatismos pensados para a sua casa ou empresa, do primeiro esboço à instalação final.</p>
-
-                        <div class="hero-features">
-                            <div class="feature-item">
-                                <span class="feature-icon"><i class="fas fa-check"></i></span>
-                                <p>Soluções em Alumínio & PVC para a sua casa ou empresa</p>
-                            </div>
-                            <div class="feature-item">
-                                <span class="feature-icon"><i class="fas fa-check"></i></span>
-                                <p>Soluções adaptadas às suas necessidades específicas</p>
-                            </div>
-                            <div class="feature-item">
-                                <span class="feature-icon"><i class="fas fa-check"></i></span>
-                                <p>Acabamento perfeito e atenção ao detalhe em cada projeto</p>
-                            </div>
-                        </div>
-
-                        <div class="hero-cta-row">
-                            <a class="cta-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
-                            <a class="cta-button-outline" href="servicos.html">Ver Serviços</a>
-                        </div>
-
-                        <div class="hero-badges">
-                            <span class="hero-badge"><i class="fas fa-file-invoice"></i> Orçamento gratuito</span>
-                            <span class="hero-badge"><i class="fas fa-user-check"></i> Atendimento personalizado</span>
-                            <span class="hero-badge"><i class="fas fa-ruler-combined"></i> Feito à medida</span>
-                        </div>
-                    </div>
-
-                    <div class="hero-visual-photo">
-                        <img src="Fotos/e_2.jpeg" alt="Janela em PVC instalada pela West Solutions">
-                        <div class="floating-card card-top">
-                            <i class="fas fa-award"></i>
-                            <div>
-                                <strong>Fundada em 2023</strong>
-                                <span>West Solutions, Lda.</span>
-                            </div>
-                        </div>
-                        <div class="floating-card card-bottom">
-                            <i class="fas fa-window-maximize"></i>
-                            <div>
-                                <strong>Caixilharia PVC</strong>
-                                <span>Feito à medida</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <div class="stats-bar">
-            <div class="container stats-bar-grid">
-                <div class="stat-item">
-                    <h3>2023</h3>
-                    <p>Ano de Fundação</p>
-                </div>
-                <div class="stat-item">
-                    <h3>7</h3>
-                    <p>Serviços Especializados</p>
-                </div>
-                <div class="stat-item">
-                    <h3>100%</h3>
-                    <p>Feito à Medida</p>
-                </div>
-                <div class="stat-item">
-                    <h3>PVC/Alu</h3>
-                    <p>Materiais de Qualidade</p>
-                </div>
-            </div>
+    <div class="mobile-menu" id="mobileMenu">
+        <a class="mobile-link" href="index.html" aria-current="page">Início<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="servicos.html">Serviços<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="projetos.html">Projetos<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="sobre.html">Sobre nós<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-link" href="contacto.html">Contacto<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <div class="btn-row">
+            <a class="btn btn--solid" href="contacto.html#orcamento">Pedir orçamento</a>
+            <a class="btn" href="tel:+351925196322"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg> Ligar</a>
         </div>
+    </div>
 
-        <section class="section-light">
-            <div class="container">
-                <span class="section-tag">O que fazemos</span>
-                <h2>Os Nossos Serviços</h2>
-                <p class="section-intro">Oferecemos soluções completas em caixilharia, serralharia e automatismos, adaptadas às necessidades de cada cliente.</p>
-                <div class="services-grid">
-
-                    <div class="service-card reveal" data-delay="0">
-                        <img class="service-card-photo" src="Fotos/e_2.jpeg" alt="Janela em PVC instalada pela West Solutions">
-                        <h3>Caixilharia em PVC & Alumínio</h3>
-                        <p>Janelas e portas que unem conforto, isolamento e durabilidade feitas à medida do seu espaço.</p>
-                    </div>
-
-                    <div class="service-card reveal" data-delay="90">
-                        <img class="service-card-photo" src="Fotos/c_1%20%281%29.jpeg" alt="Guarda-corpos em vidro e alumínio numa escada exterior">
-                        <h3>Guardas e Corrimãos em Vidro</h3>
-                        <p>Guardas e corrimãos em vidro e alumínio para escadas, varandas e terraços, com acabamento moderno.</p>
-                    </div>
-
-                    <div class="service-card reveal" data-delay="180">
-                        <img class="service-card-photo" src="Fotos/b_2.jpeg" alt="Portão automático seccionado instalado pela West Solutions">
-                        <h3>Portões e Automatismos</h3>
-                        <p>Portões de alumínio, seccionados e sistemas de automatização que garantem segurança e comodidade.</p>
-                    </div>
-
-                </div>
-                <div class="section-footer-link">
-                    <a class="cta-button-outline" style="color: var(--primary-color); border-color: var(--primary-color);" href="servicos.html">Ver todos os serviços</a>
+    <main id="conteudo">
+        <section class="hero">
+            <div class="hero-media">
+                <img src="img/hero-arquitetura.jpg" alt="Fachada contemporânea com janelas em banda e linhas retas" fetchpriority="high">
+            </div>
+            <div class="container hero-content">
+                <span class="eyebrow">Alumínio &amp; PVC, feito à medida</span>
+                <h1 class="hero-title">A qualidade está nos detalhes. A diferença está na execução</h1>
+                <p class="hero-text">Soluções em Alumínio &amp; PVC desenvolvidas à medida de cada projeto, com materiais de qualidade, rigor técnico e uma instalação cuidada.</p>
+                <div class="btn-row">
+                    <a class="btn btn--light" href="contacto.html#orcamento" onclick="acaoPedirOrcamento(event)">Pedir orçamento</a>
+                    <a class="btn btn--outline-light" href="servicos.html">Ver serviços</a>
                 </div>
             </div>
         </section>
 
-        <section class="section-white">
+        <section class="section" id="servicos" aria-labelledby="servicos-title">
             <div class="container">
-                <span class="section-tag">Diferenciais</span>
-                <h2>Porque Escolher a Nossa Empresa</h2>
-                <div class="tech-grid">
-                    <div class="tech-item reveal" data-delay="0">
-                        <div class="tech-number">01</div>
-                        <h3>Equipa Especializada</h3>
-                        <p>Profissionais experientes que garantem execução perfeita e resultados de excelência.</p>
+                <div class="split-head">
+                    <div>
+                        <span class="eyebrow">O que fazemos</span>
+                        <h2 class="h2 h2--wide" id="servicos-title">Soluções completas em alumínio e PVC</h2>
                     </div>
-
-                    <div class="tech-item reveal" data-delay="60">
-                        <div class="tech-number">02</div>
-                        <h3>Soluções Personalizadas</h3>
-                        <p>Cada projeto é único, feito à medida das suas necessidades.</p>
-                    </div>
-
-                    <div class="tech-item reveal" data-delay="120">
-                        <div class="tech-number">03</div>
-                        <h3>Qualidade Garantida</h3>
-                        <p>Materiais duráveis e acabamentos impecáveis em todos os detalhes.</p>
-                    </div>
-
-                    <div class="tech-item reveal" data-delay="180">
-                        <div class="tech-number">04</div>
-                        <h3>Atendimento Próximo</h3>
-                        <p>Acompanhamento constante, com suporte dedicado e satisfação garantida.</p>
-                    </div>
-
-                    <div class="tech-item reveal" data-delay="240">
-                        <div class="tech-number">05</div>
-                        <h3>Confiança e Segurança</h3>
-                        <p>Projetos realizados com rigor, segurança e total transparência.</p>
-                    </div>
+                    <a class="btn" href="servicos.html">Todos os serviços</a>
                 </div>
-            </div>
-        </section>
-
-        <section class="section-light">
-            <div class="container">
-                <div class="about-content">
-                    <div class="about-text reveal-left">
-                        <span class="section-tag">Quem somos</span>
-                        <h2>Sobre a West Solutions</h2>
-                        <p>Fundada em 2023, a nossa empresa nasceu com um objetivo claro: transformar ideias em soluções de serralharia de qualidade. Especializamo-nos em Alumínio & PVC, oferecendo produtos feitos à medida para a sua casa ou empresa.</p>
-                        <p>Apesar de sermos recentes, trazemos compromisso, atenção ao detalhe e dedicação a cada projeto — do planeamento até à instalação.</p>
-                        <a class="cta-button-outline" style="color: var(--primary-color); border-color: var(--primary-color); margin-top: 0.5rem;" href="sobre.html">Saber mais sobre nós</a>
-                    </div>
-
-                    <div class="about-visual reveal-right">
-                        <blockquote>"Cada solução é pensada para unir qualidade, funcionalidade e estética."</blockquote>
-                        <div class="about-highlights">
-                            <div class="about-highlight">
-                                <i class="fas fa-calendar-check"></i>
-                                <strong>2023</strong>
-                                <span>Ano de fundação</span>
-                            </div>
-                            <div class="about-highlight">
-                                <i class="fas fa-layer-group"></i>
-                                <strong>Alu & PVC</strong>
-                                <span>Especialização</span>
-                            </div>
-                            <div class="about-highlight">
-                                <i class="fas fa-ruler-combined"></i>
-                                <strong>100%</strong>
-                                <span>Feito à medida</span>
-                            </div>
-                            <div class="about-highlight">
-                                <i class="fas fa-handshake"></i>
-                                <strong>Rigor</strong>
-                                <span>E transparência</span>
-                            </div>
-                        </div>
+                <div class="svc-index">
+                    <ol class="svc-list">
+                    <li>
+                        <a class="svc-row" href="servicos.html#caixilharia" data-index="0">
+                            <span class="svc-num">01</span>
+                            <img class="svc-thumb" src="img/servico-caixilharia.jpg" alt="" loading="lazy" width="900" height="1125">
+                            <span class="svc-main"><span class="svc-name">Caixilharia em PVC e alumínio</span><span class="svc-text">Conforto, isolamento térmico e acústico e durabilidade, feitos à medida do seu espaço.</span></span>
+                            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="svc-row" href="servicos.html#guardas" data-index="1">
+                            <span class="svc-num">02</span>
+                            <img class="svc-thumb" src="img/servico-guardas-vidro.jpg" alt="" loading="lazy" width="900" height="1125">
+                            <span class="svc-main"><span class="svc-name">Guardas e corrimãos em vidro</span><span class="svc-text">Guardas e corrimãos em vidro temperado e alumínio, com um acabamento moderno e discreto.</span></span>
+                            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="svc-row" href="servicos.html#estores" data-index="2">
+                            <span class="svc-num">03</span>
+                            <img class="svc-thumb" src="img/servico-estores.jpg" alt="" loading="lazy" width="900" height="1125">
+                            <span class="svc-main"><span class="svc-name">Estores e redes mosquiteiras</span><span class="svc-text">Estores elétricos ou manuais e redes mosquiteiras para controlar a luz e proteger a casa.</span></span>
+                            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="svc-row" href="servicos.html#portoes" data-index="3">
+                            <span class="svc-num">04</span>
+                            <img class="svc-thumb" src="img/servico-portoes.jpg" alt="" loading="lazy" width="900" height="1125">
+                            <span class="svc-main"><span class="svc-name">Portões e automatismos</span><span class="svc-text">Portões de alumínio, seccionados e de correr, com sistemas de automatização fiáveis.</span></span>
+                            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="svc-row" href="servicos.html#gradeamentos" data-index="4">
+                            <span class="svc-num">05</span>
+                            <img class="svc-thumb" src="img/servico-vedacoes.jpg" alt="" loading="lazy" width="900" height="1125">
+                            <span class="svc-main"><span class="svc-name">Gradeamentos e vedações</span><span class="svc-text">Gradeamentos, vedações lameladas e estruturas resistentes, desenhadas para o seu espaço.</span></span>
+                            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="svc-row" href="servicos.html#manutencao" data-index="5">
+                            <span class="svc-num">06</span>
+                            <img class="svc-thumb" src="img/servico-manutencao.jpg" alt="" loading="lazy" width="900" height="1125">
+                            <span class="svc-main"><span class="svc-name">Manutenção e reparação</span><span class="svc-text">Para que janelas, portões, estores e automatismos continuem a funcionar como no primeiro dia.</span></span>
+                            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="svc-row" href="servicos.html#soldadura" data-index="6">
+                            <span class="svc-num">07</span>
+                            <img class="svc-thumb" src="img/servico-soldadura.jpg" alt="" loading="lazy" width="900" height="1125">
+                            <span class="svc-main"><span class="svc-name">Soldadura</span><span class="svc-text">Trabalhos de soldadura em ferro e alumínio, com o rigor que cada estrutura exige.</span></span>
+                            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </li>
+                    </ol>
+                    <div class="svc-preview" aria-hidden="true">
+                    <img src="img/servico-caixilharia.jpg" alt="" loading="lazy" width="900" height="1125" class="is-active">
+                    <img src="img/servico-guardas-vidro.jpg" alt="" loading="lazy" width="900" height="1125">
+                    <img src="img/servico-estores.jpg" alt="" loading="lazy" width="900" height="1125">
+                    <img src="img/servico-portoes.jpg" alt="" loading="lazy" width="900" height="1125">
+                    <img src="img/servico-vedacoes.jpg" alt="" loading="lazy" width="900" height="1125">
+                    <img src="img/servico-manutencao.jpg" alt="" loading="lazy" width="900" height="1125">
+                    <img src="img/servico-soldadura.jpg" alt="" loading="lazy" width="900" height="1125">
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="section-white">
-            <div class="container">
-                <span class="section-tag">Trabalhos Reais</span>
-                <h2>Alguns dos Nossos Projetos</h2>
-                <div class="mini-carousel">
-                    <button class="carousel-arrow carousel-prev" aria-label="Projetos anteriores"><i class="fas fa-chevron-left"></i></button>
-                    <div class="mini-carousel-track">
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/e_1%20%281%29.jpeg" alt="Janela em PVC instalada pela West Solutions">
-                        </div>
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/f_1%20%281%29.jpeg" alt="Porta de entrada instalada pela West Solutions">
-                        </div>
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/c_3%20%282%29.jpeg" alt="Guarda-corpos em vidro numa varanda">
-                        </div>
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/b_2%20%281%29.jpeg" alt="Portão automático seccionado">
-                        </div>
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/d_2%20%281%29.jpeg" alt="Vedação lamelada em alumínio">
-                        </div>
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/b_1%20%281%29.jpeg" alt="Portão pedonal em alumínio lamelado">
-                        </div>
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/d_3.jpeg" alt="Remate de vedação num jardim">
-                        </div>
-                        <div class="mini-carousel-item">
-                            <img src="Fotos/c_3%20%283%29.jpeg" alt="Corrimão branco numa escada exterior ao pôr do sol">
-                        </div>
-                    </div>
-                    <button class="carousel-arrow carousel-next" aria-label="Mais projetos"><i class="fas fa-chevron-right"></i></button>
+        <section class="statement" aria-labelledby="statement-title">
+            <div class="container statement-grid">
+                <div class="statement-mark" aria-hidden="true"><span></span></div>
+                <div>
+                    <span class="eyebrow">Sobre nós</span>
+                    <h2 class="statement-title" id="statement-title">Fazemos diferente.<br>Fazemos com rigor</h2>
                 </div>
-                <div class="section-footer-link">
-                    <a class="cta-button-outline" style="color: var(--primary-color); border-color: var(--primary-color);" href="galeria.html">Ver galeria completa</a>
+                <div class="statement-text">
+                    <p>A West Solutions dedica-se ao desenvolvimento e instalação de soluções em alumínio e PVC, combinando conhecimento técnico, espírito empreendedor e uma abordagem personalizada a cada projeto.</p>
+                    <a class="link-arrow" href="sobre.html">Conhecer a West Solutions <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
                 </div>
             </div>
         </section>
 
-        <div class="stats-bar">
-            <div class="container" style="text-align: center;">
-                <h2 style="color: #fff; margin-bottom: 1rem;">Pronto para começar o seu projeto?</h2>
-                <p style="color: #cbd5e1; max-width: 560px; margin: 0 auto 2rem;">Peça já o seu orçamento gratuito e sem compromisso. Respondemos rapidamente.</p>
-                <a class="cta-button" href="contacto.html" onclick="acaoPedirOrcamento(event)">Pedir Orçamento</a>
+        <section class="config" aria-labelledby="config-title">
+            <div class="config-stage">
+                <div class="scene" id="scene" data-type="batente" data-view="completa" data-wood="false" role="img" aria-label="Desenho de uma janela vista do interior">
+                    <div class="scene-zoom">
+                        <span class="dim dim--w" aria-hidden="true"><span>1200</span></span>
+                        <span class="dim dim--h" aria-hidden="true"><span>1500</span></span>
+                        <div class="win-opening"></div>
+                        <div class="win-view"></div>
+                        <div class="win-frame">
+                            <div class="sashes">
+                                <div class="sash sash--left"><div class="glass"></div><span class="handle"></span></div>
+                                <div class="sash sash--right"><div class="glass"></div><span class="handle"></span></div>
+                            </div>
+                        </div>
+                        <div class="win-sill"></div>
+                    </div>
+                </div>
+                <p class="scene-caption">Desenho ilustrativo · medidas em mm</p>
             </div>
-        </div>
+
+            <div class="config-panel">
+                <span class="eyebrow">Configurador</span>
+                <h2 class="h2" id="config-title">Veja como abre cada janela</h2>
+                <p class="lead">Escolha o tipo de abertura e a cor do perfil.</p>
+
+                <ol class="type-list">
+                        <li><button class="type-tile" type="button" aria-pressed="true" data-type="batente" data-name="Batente" data-desc="Abre para dentro em toda a largura: ventilação total e vidros fáceis de limpar."><span class="type-num">01</span><span class="type-name">Batente</span><svg viewBox="0 0 40 40"><rect x="5" y="4" width="30" height="32"/><path d="M20 4v32"/><path d="M5 20L20 5M5 20l15 15M35 20L20 5M35 20L20 35" stroke-dasharray="2 2"/></svg></button></li>
+                        <li><button class="type-tile" type="button" aria-pressed="false" data-type="oscilo" data-name="Oscilo-batente" data-desc="Bascula no topo para arejar com segurança e abre totalmente quando precisa."><span class="type-num">02</span><span class="type-name">Oscilo-batente</span><svg viewBox="0 0 40 40"><rect x="8" y="4" width="24" height="32"/><path d="M8 20L32 5M8 20l24 15" stroke-dasharray="2 2"/><path d="M20 36L8 5M20 36L32 5" stroke-dasharray="1 2.5"/></svg></button></li>
+                        <li><button class="type-tile" type="button" aria-pressed="false" data-type="correr" data-name="Correr" data-desc="As folhas deslizam sem ocupar espaço. Ideal para varandas e grandes vãos."><span class="type-num">03</span><span class="type-name">Correr</span><svg viewBox="0 0 40 40"><rect x="4" y="6" width="32" height="28"/><path d="M19 6v28M21 9v22"/><path d="M8 20h7M8 20l3-3M8 20l3 3M32 20h-7M32 20l-3-3M32 20l-3 3"/></svg></button></li>
+                        <li><button class="type-tile" type="button" aria-pressed="false" data-type="fixa" data-name="Fixa" data-desc="Não abre: máxima entrada de luz e o melhor isolamento onde não é preciso ventilar."><span class="type-num">04</span><span class="type-name">Fixa</span><svg viewBox="0 0 40 40"><rect x="6" y="4" width="28" height="32"/><rect x="9" y="7" width="22" height="26"/></svg></button></li>
+                </ol>
+                <p class="type-desc" id="typeDesc" aria-live="polite">Abre para dentro em toda a largura: ventilação total e vidros fáceis de limpar.</p>
+
+                <div class="config-label"><span>Cor do perfil</span><span id="colorName">Branco</span></div>
+                <div class="swatches">
+                        <button class="swatch" type="button" aria-pressed="true" aria-label="Branco" title="Branco" data-name="Branco" data-color="#f4f4f1" style="--c: #f4f4f1"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Cinza claro" title="Cinza claro" data-name="Cinza claro" data-color="#c9cdce" style="--c: #c9cdce"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Antracite" title="Antracite" data-name="Antracite" data-color="#3b4146" style="--c: #3b4146"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Preto" title="Preto" data-name="Preto" data-color="#1f1f1f" style="--c: #1f1f1f"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Madeira" title="Madeira" data-name="Madeira" data-color="#8a5a37" data-wood="true" style="--c: repeating-linear-gradient(100deg, #8a5a37 0 3px, #7a4c2c 3px 5px, #93653f 5px 9px)"></button>
+                </div>
+
+                <div class="config-actions">
+                    <button class="replay" type="button" id="replay"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg> Ver outra vez</button>
+                    <a class="link-arrow" href="contacto.html?servico=Janelas#orcamento">Pedir orçamento <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--mist" aria-labelledby="estetica-title">
+            <div class="container">
+                <div class="split-head">
+                    <div>
+                        <span class="eyebrow">Acabamentos</span>
+                        <h2 class="h2 h2--wide" id="estetica-title">Cores e acabamentos para cada estilo</h2>
+                    </div>
+                    <p class="lead split-lead">Cores, acabamentos e ferragens escolhidos para combinar com a sua casa. Na visita mostramos-lhe as opções disponíveis para cada solução.</p>
+                </div>
+                <div class="mosaic">
+                    <figure class="mosaic-item fade">
+                        <div class="mosaic-media"><img src="img/estetica-antracite.jpg" alt="Janela moderna com caixilho antracite" loading="lazy" width="900" height="1125"></div>
+                        <figcaption><strong>Antracite e preto</strong><span>Cores escuras que desenham a fachada e dão um ar contemporâneo a qualquer casa.</span></figcaption>
+                    </figure>
+                    <figure class="mosaic-item fade">
+                        <div class="mosaic-media"><img src="img/estetica-branco.jpg" alt="Janela branca numa cozinha luminosa" loading="lazy" width="900" height="1125"></div>
+                        <figcaption><strong>Branco intemporal</strong><span>Luminoso e fácil de combinar: continua a ser a escolha mais versátil.</span></figcaption>
+                    </figure>
+                    <figure class="mosaic-item fade">
+                        <div class="mosaic-media"><img src="img/estetica-madeira.jpg" alt="Sala com grandes janelas em tons de madeira" loading="lazy" width="900" height="1125"></div>
+                        <figcaption><strong>Tons de madeira</strong><span>O aspeto quente da madeira, com a resistência e a pouca manutenção dos materiais atuais.</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="live" aria-labelledby="live-title">
+            <div class="container live-grid">
+                <div>
+                    <span class="eyebrow">Em vídeo</span>
+                    <h2 class="h2" id="live-title">Obras reais, em funcionamento</h2>
+                    <p class="lead">Vídeos curtos filmados pela nossa equipa em trabalhos acabados. Escolha um para ver.</p>
+                    <div class="live-tabs" role="tablist" aria-label="Vídeos de trabalhos">
+                        <button class="live-tab" type="button" role="tab" aria-selected="true" data-src="video/projetos/b_3-2.mp4" data-poster="img/projetos/b_3-2.jpg" data-caption="Portão de correr com automatismo, instalado pela nossa equipa.">Portão automático</button>
+                        <button class="live-tab" type="button" role="tab" aria-selected="false" data-src="video/projetos/g_1.mp4" data-poster="img/projetos/g_1.jpg" data-caption="Estore de enrolar em alumínio, instalado pela nossa equipa.">Estore</button>
+                        <button class="live-tab" type="button" role="tab" aria-selected="false" data-src="video/projetos/a_3-1.mp4" data-poster="img/projetos/a_3-1.jpg" data-caption="Rede mosquiteira plissada numa porta de varanda.">Mosquiteira</button>
+                    </div>
+                    <div class="btn-row">
+                        <a class="btn btn--light" href="projetos.html">Ver todos os projetos</a>
+                        <a class="btn btn--outline-light" href="contacto.html#orcamento" onclick="acaoPedirOrcamento(event)">Pedir orçamento</a>
+                    </div>
+                </div>
+                <figure class="live-player">
+                    <div class="live-frame">
+                        <video id="liveVideo" muted loop playsinline preload="none" poster="img/projetos/b_3-2.jpg" data-src="video/projetos/b_3-2.mp4" aria-label="Vídeo de um trabalho da West Solutions"></video>
+                        <span class="live-badge">Obra real</span>
+                    </div>
+                    <figcaption class="live-caption" id="liveCaption">Portão de correr com automatismo, instalado pela nossa equipa.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="obras-title">
+            <div class="container">
+                <div class="split-head" data-rail>
+                    <div>
+                        <span class="eyebrow">Projetos recentes</span>
+                        <h2 class="h2" id="obras-title">Feito por nós, à medida de cada casa</h2>
+                    </div>
+                    <div class="rail-nav">
+                        <button class="square-btn" type="button" data-rail-prev aria-label="Projetos anteriores"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+                        <button class="square-btn" type="button" data-rail-next aria-label="Mais projetos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+                    </div>
+                </div>
+            </div>
+            <div class="rail">
+                <button class="rail-item" type="button" data-media='["Fotos/e_2.jpeg"]' data-title="Janela dupla em PVC branco">
+                    <div class="card-media"><img src="img/projetos/e_2.jpg" alt="Janela dupla em PVC branco" loading="lazy"></div>
+                    <span>Janelas</span>
+                </button>
+                <button class="rail-item" type="button" data-media='["Fotos/c_3%20%281%29.jpeg", "Fotos/c_3%20%282%29.jpeg", "Fotos/c_3%20%283%29.jpeg", "Fotos/c_3%20%284%29.jpeg"]' data-title="Guarda de varanda branca">
+                    <div class="card-media"><img src="img/projetos/c_3-1.jpg" alt="Guarda de varanda branca" loading="lazy"></div>
+                    <span>Guardas e corrimãos</span>
+                </button>
+                <button class="rail-item" type="button" data-media='["Fotos/d_2%20%281%29.jpeg", "Fotos/d_2%20%282%29.jpeg", "Fotos/d_2%20%283%29.jpeg", "Fotos/d_2%20%284%29.jpeg", "Fotos/d_2%20%285%29.jpeg", "Fotos/d_2%20%286%29.jpeg", "Fotos/d_2%20%287%29.jpeg", "Fotos/d_2%20%288%29.jpeg"]' data-title="Vedação lamelada verde com portão">
+                    <div class="card-media"><img src="img/projetos/d_2-1.jpg" alt="Vedação lamelada verde com portão" loading="lazy"></div>
+                    <span>Gradeamentos e vedações</span>
+                </button>
+                <button class="rail-item" type="button" data-media='["Fotos/b_1%20%281%29.jpeg", "Fotos/b_1%20%282%29.jpeg", "Fotos/b_1%20%283%29.jpeg", "Fotos/b_1%20%284%29.jpeg", "Fotos/b_1%20%285%29.jpeg", "Fotos/b_1%20%286%29.jpeg", "Fotos/b_1%20%287%29.jpeg", "Fotos/b_1%20%288%29.jpeg"]' data-title="Portão pedonal em alumínio lamelado branco">
+                    <div class="card-media"><img src="img/projetos/b_1-1.jpg" alt="Portão pedonal em alumínio lamelado branco" loading="lazy"></div>
+                    <span>Portões e automatismos</span>
+                </button>
+                <button class="rail-item" type="button" data-media='["Fotos/f_1%20%281%29.jpeg", "Fotos/f_1%20%282%29.jpeg"]' data-title="Porta de entrada cinza">
+                    <div class="card-media"><img src="img/projetos/f_1-1.jpg" alt="Porta de entrada cinza" loading="lazy"></div>
+                    <span>Portas</span>
+                </button>
+                <button class="rail-item" type="button" data-media='["Fotos/c_1%20%281%29.jpeg", "Fotos/c_1%20%282%29.jpeg", "Fotos/c_1%20%283%29.jpeg", "Fotos/c_1%20%284%29.jpeg", "Fotos/c_1%20%285%29.jpeg", "Fotos/c_1%20%286%29.jpeg", "Fotos/c_1%20%287%29.jpeg", "Fotos/c_1%20%288%29.jpeg", "Fotos/c_1%20%289%29.jpeg", "Fotos/c_1%20%2810%29.jpeg", "Fotos/c_1%20%2811%29.jpeg", "Fotos/c_1%20%2812%29.jpeg", "Fotos/c_1%20%2813%29.jpeg", "Fotos/c_1%20%2814%29.jpeg", "Fotos/c_1%20%2815%29.jpeg", "Fotos/c_1%20%2816%29.jpeg", "Fotos/c_1%20%2817%29.jpeg", "Fotos/c_1%20%2818%29.jpeg"]' data-title="Guarda-corpos em vidro e alumínio">
+                    <div class="card-media"><img src="img/projetos/c_1-1.jpg" alt="Guarda-corpos em vidro e alumínio" loading="lazy"></div>
+                    <span>Guardas e corrimãos</span>
+                </button>
+                <button class="rail-item" type="button" data-media='["Fotos/e_4.jpeg"]' data-title="Janela em PVC com acabamento madeira">
+                    <div class="card-media"><img src="img/projetos/e_4.jpg" alt="Janela em PVC com acabamento madeira" loading="lazy"></div>
+                    <span>Janelas</span>
+                </button>
+                <button class="rail-item" type="button" data-media='["Fotos/c_5%20%281%29.jpeg", "Fotos/c_5%20%282%29.jpeg"]' data-title="Corrimão em escada de mármore">
+                    <div class="card-media"><img src="img/projetos/c_5-1.jpg" alt="Corrimão em escada de mármore" loading="lazy"></div>
+                    <span>Guardas e corrimãos</span>
+                </button>
+            </div>
+            <div class="container">
+                <div class="btn-row">
+                    <a class="link-arrow" href="projetos.html">Ver todos os projetos <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="perguntas-frequentes" aria-labelledby="faq-title">
+            <div class="container faq">
+                <div>
+                    <span class="eyebrow">Perguntas frequentes</span>
+                    <h2 class="h2" id="faq-title">Tem dúvidas? Nós respondemos</h2>
+                    <p class="lead">As perguntas que mais nos fazem antes de começar um projeto. Não encontrou a sua? Fale connosco.</p>
+                    <div class="btn-row">
+                        <a class="btn" href="contacto.html#orcamento">Fazer uma pergunta</a>
+                    </div>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>O orçamento é gratuito?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>Sim. O orçamento é gratuito e sem compromisso. Pode pedi-lo pelo formulário, por telefone ou pelo WhatsApp.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Em que zonas trabalham?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>Trabalhamos em todo o país. Indique a localidade da obra no pedido de orçamento e combinamos a visita ao local.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>PVC ou alumínio: qual devo escolher?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>O PVC isola muito bem do frio, do calor e do ruído, precisa de pouca manutenção e tem um custo mais contido. O alumínio é mais resistente e permite perfis mais finos, grandes vãos envidraçados e uma enorme variedade de cores. Os dois dão excelentes resultados: na visita ajudamos a escolher o mais indicado para a sua casa e para o seu orçamento.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Fazem a medição no local?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>Sim. Antes de produzir, deslocamo-nos à obra para avaliar o espaço e tirar as medidas exatas. Cada solução é feita à medida.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Substituir as janelas obriga a fazer obras?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>Na maioria dos casos a substituição é feita sem grandes obras de alvenaria. Na visita avaliamos o estado dos vãos e explicamos o que é necessário em cada caso.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Quanto tempo demora um trabalho?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>Depende do tipo de solução, das quantidades e dos materiais escolhidos. O prazo de produção e de instalação fica indicado no orçamento, para saber sempre com o que pode contar.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Os trabalhos têm garantia?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>Sim, os nossos trabalhos têm garantia. E depois da instalação continuamos disponíveis para manutenção, afinações e qualquer dúvida.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Também fazem manutenção e reparações?<span class="plus" aria-hidden="true"></span></summary>
+                        <p>Sim. Fazemos afinação de janelas e portas, reparação de automatismos de portões e estores e substituição de peças e vidros.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" aria-labelledby="cta-title">
+            <div class="container">
+                <div>
+                    <h2 class="h2 h2--wide" id="cta-title">Tem um projeto em mente?</h2>
+                    <p class="lead">Conte-nos o que procura, ajudamos a encontrar a solução mais adequada às suas necessidades.</p>
+                </div>
+                <div class="btn-row">
+                    <a class="btn btn--solid" href="contacto.html#orcamento" onclick="acaoPedirOrcamento(event)">Pedir orçamento <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                    <a class="btn" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="ico ico--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> WhatsApp</a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <div style="display: flex; align-items: center; gap: 1rem;">
-                <img src="west_solutions_logo.jpeg" alt="West Solutions" style="height: 46px; border-radius: 6px;">
-                <p>&copy; 2026 West Solutions. Todos os direitos reservados.</p>
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <img src="img/logo-branco.png" alt="West Solutions, Alumínio e PVC" width="943" height="214" loading="lazy">
+                <p>Caixilharia, serralharia e automatismos em alumínio e PVC, feitos à medida, em todo o país.</p>
             </div>
-            <div class="footer-links">
-                <a href="index.html">Início</a>
-                <a href="servicos.html">Serviços</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="contacto.html">Contacto</a>
+            <div>
+                <h3>Contactos</h3>
+                <ul>
+                    <li><a href="tel:+351925196322">+351 925 196 322</a></li>
+                    <li><a href="tel:+351911722862">+351 911 722 862</a></li>
+                    <li><a href="mailto:westsolutions@sapo.pt">westsolutions@sapo.pt</a></li>
+                </ul>
             </div>
-            <div class="social-links">
-                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
-                <a href="https://www.instagram.com/westsolutionslda/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <div>
+                <h3>Morada e horário</h3>
+                <ul>
+                    <li>Rua da Guerra Peninsular, nº 44, Pavilhão C<br>2530-787 Toledo, Lourinhã</li>
+                    <li>Segunda a sexta, 08:00–17:00<br>Almoço 13:00–14:00</li>
+                </ul>
             </div>
+            <div>
+                <h3>Navegação</h3>
+                <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="projetos.html">Projetos</a></li>
+                        <li><a href="sobre.html">Sobre nós</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>&copy; 2026 West Solutions, Lda. Todos os direitos reservados.</span>
+            <a class="social" href="https://www.instagram.com/westsolutionslda/" target="_blank" rel="noopener"><svg class="ico--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg> Instagram</a>
         </div>
     </footer>
 
-    <a class="whatsapp-float" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" aria-label="Contactar via WhatsApp" title="Fale connosco no WhatsApp">
-        <i class="fab fa-whatsapp"></i>
+    <a class="wa-float" href="https://wa.me/351925196322?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar connosco pelo WhatsApp">
+        <svg class="ico--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
     </a>
 
     <script src="script.js"></script>
