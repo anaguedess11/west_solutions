@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261229b">
+    <link rel="stylesheet" href="styles.css?v=20261230a">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O orçamento é gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O orçamento é gratuito e sem compromisso. Pode pedi-lo pelo formulário, por telefone ou pelo WhatsApp."}}, {"@type": "Question", "name": "Em que zonas trabalham?", "acceptedAnswer": {"@type": "Answer", "text": "Trabalhamos em todo o país. Indique a localidade da obra no pedido de orçamento e combinamos a visita ao local."}}, {"@type": "Question", "name": "PVC ou alumínio: qual devo escolher?", "acceptedAnswer": {"@type": "Answer", "text": "O PVC isola muito bem do frio, do calor e do ruído, precisa de pouca manutenção e tem um custo mais contido. O alumínio é mais resistente e permite perfis mais finos, grandes vãos envidraçados e uma enorme variedade de cores. Os dois dão excelentes resultados: na visita ajudamos a escolher o mais indicado para a sua casa e para o seu orçamento."}}, {"@type": "Question", "name": "Fazem a medição no local?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Antes de produzir, deslocamo-nos à obra para avaliar o espaço e tirar as medidas exatas. Cada solução é feita à medida."}}, {"@type": "Question", "name": "Substituir as janelas obriga a fazer obras?", "acceptedAnswer": {"@type": "Answer", "text": "Na maioria dos casos a substituição é feita sem grandes obras de alvenaria. Na visita avaliamos o estado dos vãos e explicamos o que é necessário em cada caso."}}, {"@type": "Question", "name": "Quanto tempo demora um trabalho?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do tipo de solução, das quantidades e dos materiais escolhidos. O prazo de produção e de instalação fica indicado no orçamento, para saber sempre com o que pode contar."}}, {"@type": "Question", "name": "Os trabalhos têm garantia?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, os nossos trabalhos têm garantia. E depois da instalação continuamos disponíveis para manutenção, afinações e qualquer dúvida."}}, {"@type": "Question", "name": "Também fazem manutenção e reparações?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Fazemos afinação de janelas e portas, reparação de automatismos de portões e estores e substituição de peças e vidros."}}]}</script>
 </head>
 <body>
@@ -168,7 +168,7 @@
 
         <section class="config" aria-labelledby="config-title">
             <div class="config-stage">
-                <div class="scene" id="scene" data-type="batente" data-view="completa" data-wood="false" role="img" aria-label="Desenho de uma janela vista do interior">
+                <div class="scene scene--window" data-product="janelas" data-type="batente" data-wood="false" role="img" aria-label="Desenho de uma janela vista do interior">
                     <div class="scene-zoom">
                         <span class="dim dim--w" aria-hidden="true"><span>1200</span></span>
                         <span class="dim dim--h" aria-hidden="true"><span>1500</span></span>
@@ -183,34 +183,139 @@
                         <div class="win-sill"></div>
                     </div>
                 </div>
+
+                <div class="scene scene--gate" data-product="portoes" data-type="batente" data-finish="horizontal" role="img" aria-label="Desenho de um portão visto da rua" hidden>
+                    <div class="gate-zoom">
+                        <div class="g-facade"></div>
+                        <div class="g-wall g-wall--l"></div>
+                        <div class="g-wall g-wall--r"></div>
+                        <div class="g-opening">
+                            <div class="g-view"></div>
+                            <div class="g-leaves">
+                                <div class="g-leaf g-leaf--l"></div>
+                                <div class="g-leaf g-leaf--r"></div>
+                            </div>
+                            <div class="g-sec"></div>
+                        </div>
+                        <div class="g-pillar g-pillar--l"></div>
+                        <div class="g-pillar g-pillar--r"></div>
+                        <span class="g-lamp" aria-hidden="true"></span>
+                        <div class="g-ground"></div>
+                        <div class="g-dims" aria-hidden="true"><span class="dim dim--w"><span class="js-dim-w">4000</span></span></div>
+                    </div>
+                </div>
+
+                <div class="scene scene--blind" data-product="estores" data-type="manual" role="img" aria-label="Desenho de uma janela com estore de enrolar" style="--p: 0" hidden>
+                    <div class="scene-zoom">
+                        <span class="dim dim--w" aria-hidden="true"><span>1200</span></span>
+                        <span class="dim dim--h" aria-hidden="true"><span>1500</span></span>
+                        <div class="win-opening"></div>
+                        <div class="win-view"></div>
+                        <div class="win-frame">
+                            <div class="sashes">
+                                <div class="sash sash--left"><div class="glass"></div><span class="handle"></span></div>
+                                <div class="sash sash--right"><div class="glass"></div><span class="handle"></span></div>
+                            </div>
+                        </div>
+                        <div class="b-box"></div>
+                        <div class="b-guide b-guide--l"></div>
+                        <div class="b-guide b-guide--r"></div>
+                        <div class="b-curtain"></div>
+                        <div class="win-sill"></div>
+                        <div class="b-strap"></div>
+                        <div class="b-winder"></div>
+                        <div class="b-switch"><i class="b-up"></i><i class="b-down"></i></div>
+                    </div>
+                </div>
+
                 <p class="scene-caption">Desenho ilustrativo · medidas em mm</p>
             </div>
 
             <div class="config-panel">
                 <span class="eyebrow">Configurador</span>
-                <h2 class="h2" id="config-title">Veja como abre cada janela</h2>
-                <p class="lead">Escolha o tipo de abertura e a cor do perfil.</p>
+                <h2 class="h2" id="config-title">Veja como funciona</h2>
+                <p class="lead">Escolha o produto, o modelo e a cor.</p>
 
-                <ol class="type-list">
+                <div class="cfg-tabs" role="tablist" aria-label="Produto">
+                    <button class="cfg-tab" type="button" role="tab" id="tab-janelas" aria-controls="cfg-janelas" aria-selected="true" data-product="janelas">Janelas</button>
+                    <button class="cfg-tab" type="button" role="tab" id="tab-portoes" aria-controls="cfg-portoes" aria-selected="false" tabindex="-1" data-product="portoes">Portões</button>
+                    <button class="cfg-tab" type="button" role="tab" id="tab-estores" aria-controls="cfg-estores" aria-selected="false" tabindex="-1" data-product="estores">Estores</button>
+                </div>
+
+                <div class="cfg-group" id="cfg-janelas" role="tabpanel" aria-labelledby="tab-janelas" data-product="janelas" data-var="--frame">
+                    <ol class="type-list">
                         <li><button class="type-tile" type="button" aria-pressed="true" data-type="batente" data-name="Batente" data-desc="Abre para dentro em toda a largura: ventilação total e vidros fáceis de limpar."><span class="type-num">01</span><span class="type-name">Batente</span><svg viewBox="0 0 40 40"><rect x="5" y="4" width="30" height="32"/><path d="M20 4v32"/><path d="M5 20L20 5M5 20l15 15M35 20L20 5M35 20L20 35" stroke-dasharray="2 2"/></svg></button></li>
                         <li><button class="type-tile" type="button" aria-pressed="false" data-type="oscilo" data-name="Oscilo-batente" data-desc="Bascula no topo para arejar com segurança e abre totalmente quando precisa."><span class="type-num">02</span><span class="type-name">Oscilo-batente</span><svg viewBox="0 0 40 40"><rect x="8" y="4" width="24" height="32"/><path d="M8 20L32 5M8 20l24 15" stroke-dasharray="2 2"/><path d="M20 36L8 5M20 36L32 5" stroke-dasharray="1 2.5"/></svg></button></li>
                         <li><button class="type-tile" type="button" aria-pressed="false" data-type="correr" data-name="Correr" data-desc="As folhas deslizam sem ocupar espaço. Ideal para varandas e grandes vãos."><span class="type-num">03</span><span class="type-name">Correr</span><svg viewBox="0 0 40 40"><rect x="4" y="6" width="32" height="28"/><path d="M19 6v28M21 9v22"/><path d="M8 20h7M8 20l3-3M8 20l3 3M32 20h-7M32 20l-3-3M32 20l-3 3"/></svg></button></li>
                         <li><button class="type-tile" type="button" aria-pressed="false" data-type="fixa" data-name="Fixa" data-desc="Não abre: máxima entrada de luz e o melhor isolamento onde não é preciso ventilar."><span class="type-num">04</span><span class="type-name">Fixa</span><svg viewBox="0 0 40 40"><rect x="6" y="4" width="28" height="32"/><rect x="9" y="7" width="22" height="26"/></svg></button></li>
-                </ol>
-                <p class="type-desc" id="typeDesc" aria-live="polite">Abre para dentro em toda a largura: ventilação total e vidros fáceis de limpar.</p>
-
-                <div class="config-label"><span>Cor do perfil</span><span id="colorName">Branco</span></div>
-                <div class="swatches">
+                    </ol>
+                    <p class="type-desc" aria-live="polite">Abre para dentro em toda a largura: ventilação total e vidros fáceis de limpar.</p>
+                    <div class="config-label"><span>Cor do perfil</span><span class="js-color-name">Branco</span></div>
+                    <div class="swatches">
                         <button class="swatch" type="button" aria-pressed="true" aria-label="Branco" title="Branco" data-name="Branco" data-color="#f4f4f1" style="--c: #f4f4f1"></button>
                         <button class="swatch" type="button" aria-pressed="false" aria-label="Cinza claro" title="Cinza claro" data-name="Cinza claro" data-color="#c9cdce" style="--c: #c9cdce"></button>
                         <button class="swatch" type="button" aria-pressed="false" aria-label="Antracite" title="Antracite" data-name="Antracite" data-color="#3b4146" style="--c: #3b4146"></button>
                         <button class="swatch" type="button" aria-pressed="false" aria-label="Preto" title="Preto" data-name="Preto" data-color="#1f1f1f" style="--c: #1f1f1f"></button>
                         <button class="swatch" type="button" aria-pressed="false" aria-label="Madeira" title="Madeira" data-name="Madeira" data-color="#8a5a37" data-wood="true" style="--c: repeating-linear-gradient(100deg, #8a5a37 0 3px, #7a4c2c 3px 5px, #93653f 5px 9px)"></button>
+                    </div>
+                    <div class="config-actions">
+                        <button class="replay js-replay" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg> Ver outra vez</button>
+                        <a class="link-arrow" href="contacto.html?servico=Janelas#orcamento">Pedir orçamento <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                    </div>
                 </div>
 
-                <div class="config-actions">
-                    <button class="replay" type="button" id="replay"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg> Ver outra vez</button>
-                    <a class="link-arrow" href="contacto.html?servico=Janelas#orcamento">Pedir orçamento <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                <div class="cfg-group" id="cfg-portoes" role="tabpanel" aria-labelledby="tab-portoes" data-product="portoes" data-var="--gc" hidden>
+                    <ol class="type-list">
+                        <li><button class="type-tile" type="button" aria-pressed="true" data-type="batente" data-name="Batente" data-desc="Duas folhas que abrem para dentro. Robusto e clássico, ideal para entradas largas." data-w="4000"><span class="type-num">01</span><span class="type-name">Batente</span><svg viewBox="0 0 40 40"><rect x="5" y="12" width="30" height="20"/><path d="M20 12v20M9 16v12M13 16v12M27 16v12M31 16v12"/></svg></button></li>
+                        <li><button class="type-tile" type="button" aria-pressed="false" data-type="correr" data-name="De correr" data-desc="A folha desliza ao longo do muro: não ocupa espaço no interior e é o mais prático de automatizar." data-w="4000"><span class="type-num">02</span><span class="type-name">De correr</span><svg viewBox="0 0 40 40"><rect x="5" y="14" width="30" height="18"/><path d="M9 18h22M9 22h22M9 26h22"/><path d="M15 8H6m0 0l3-2.5M6 8l3 2.5"/></svg></button></li>
+                        <li><button class="type-tile" type="button" aria-pressed="false" data-type="seccionado" data-name="Seccionado" data-desc="Para garagens: os painéis sobem junto ao teto e libertam toda a entrada." data-w="2500"><span class="type-num">03</span><span class="type-name">Seccionado</span><svg viewBox="0 0 40 40"><path d="M4 34V9h32v25"/><rect x="9" y="14" width="22" height="20"/><path d="M9 19h22M9 24h22M9 29h22"/></svg></button></li>
+                        <li><button class="type-tile" type="button" aria-pressed="false" data-type="pedonal" data-name="Pedonal" data-desc="Uma folha para a entrada de pessoas, a combinar com o portão principal." data-w="1000"><span class="type-num">04</span><span class="type-name">Pedonal</span><svg viewBox="0 0 40 40"><rect x="13" y="9" width="14" height="25"/><path d="M23.5 20v4"/></svg></button></li>
+                    </ol>
+                    <p class="type-desc" aria-live="polite">Duas folhas que abrem para dentro. Robusto e clássico, ideal para entradas largas.</p>
+                    <div class="config-label"><span>Acabamento</span></div>
+                    <div class="finishes">
+                        <button class="finish" type="button" aria-pressed="true" data-finish="horizontal">Lamelas horizontais</button>
+                        <button class="finish" type="button" aria-pressed="false" data-finish="vertical">Lamelas verticais</button>
+                        <button class="finish" type="button" aria-pressed="false" data-finish="lisa">Chapa lisa</button>
+                    </div>
+                    <div class="config-label"><span>Cor</span><span class="js-color-name">Antracite</span></div>
+                    <div class="swatches">
+                        <button class="swatch" type="button" aria-pressed="true" aria-label="Antracite" title="Antracite" data-name="Antracite" data-color="#3b4146" style="--c: #3b4146"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Preto" title="Preto" data-name="Preto" data-color="#1f1f1f" style="--c: #1f1f1f"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Branco" title="Branco" data-name="Branco" data-color="#efefeb" style="--c: #efefeb"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Cinza" title="Cinza" data-name="Cinza" data-color="#9aa0a5" style="--c: #9aa0a5"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Madeira" title="Madeira" data-name="Madeira" data-color="#8a5a37" style="--c: repeating-linear-gradient(100deg, #8b5c3a 0 6px, #855735 6px 8px, #8f603d 8px 15px)"></button>
+                    </div>
+                    <div class="config-actions">
+                        <button class="replay js-replay" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><circle cx="12" cy="8.5" r="1.6"/><path d="M10 14h4M10 17h4"/></svg> Abrir com o comando</button>
+                        <a class="link-arrow" href="contacto.html?servico=Port%C3%B5es%20e%20automatismos#orcamento">Pedir orçamento <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                    </div>
+                </div>
+
+                <div class="cfg-group" id="cfg-estores" role="tabpanel" aria-labelledby="tab-estores" data-product="estores" data-var="--bc" hidden>
+                    <ol class="type-list">
+                        <li><button class="type-tile" type="button" aria-pressed="true" data-type="manual" data-name="Manual" data-desc="Sobe e desce com fita ou manivela. Simples, fiável e sem instalação elétrica."><span class="type-num">01</span><span class="type-name">Manual</span><svg viewBox="0 0 40 40"><rect x="5" y="6" width="23" height="28"/><path d="M5 11h23M7 15h19M7 19h19M7 23h19"/><path d="M33 6v15"/><rect x="31" y="21" width="4" height="7"/></svg></button></li>
+                        <li><button class="type-tile" type="button" aria-pressed="false" data-type="motor" data-name="Motorizado" data-desc="Com interruptor ou comando: sobe e desce sozinho, sem esforço, e pode ser programado."><span class="type-num">02</span><span class="type-name">Motorizado</span><svg viewBox="0 0 40 40"><rect x="5" y="6" width="23" height="28"/><path d="M5 11h23M7 15h19M7 19h19M7 23h19"/><rect x="31" y="14" width="6" height="11"/><path d="M34 16.5l-1.6 2.2h3.2zM34 22.5l-1.6-2.2h3.2z"/></svg></button></li>
+                    </ol>
+                    <p class="type-desc" aria-live="polite">Sobe e desce com fita ou manivela. Simples, fiável e sem instalação elétrica.</p>
+                    <div class="config-label"><span>Posição</span><span class="js-pos">Aberto</span></div>
+                    <div class="range-row">
+                        <span>Aberto</span>
+                        <input type="range" class="js-blind-range" min="0" max="100" value="0" aria-label="Posição do estore, de aberto a fechado">
+                        <span>Fechado</span>
+                    </div>
+                    <div class="config-label"><span>Cor das lâminas</span><span class="js-color-name">Cinza alumínio</span></div>
+                    <div class="swatches">
+                        <button class="swatch" type="button" aria-pressed="true" aria-label="Cinza alumínio" title="Cinza alumínio" data-name="Cinza alumínio" data-color="#a9aeb2" style="--c: #a9aeb2"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Branco" title="Branco" data-name="Branco" data-color="#f1f0ec" style="--c: #f1f0ec"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Antracite" title="Antracite" data-name="Antracite" data-color="#3b4146" style="--c: #3b4146"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Bege" title="Bege" data-name="Bege" data-color="#d8cbb0" style="--c: #d8cbb0"></button>
+                        <button class="swatch" type="button" aria-pressed="false" aria-label="Madeira" title="Madeira" data-name="Madeira" data-color="#8a5a37" style="--c: repeating-linear-gradient(100deg, #8b5c3a 0 6px, #855735 6px 8px, #8f603d 8px 15px)"></button>
+                    </div>
+                    <div class="config-actions">
+                        <button class="replay js-replay" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg> Ver outra vez</button>
+                        <a class="link-arrow" href="contacto.html?servico=Estores#orcamento">Pedir orçamento <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -424,6 +529,6 @@
         <svg class="ico--fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
     </a>
 
-    <script src="script.js?v=20261229b"></script>
+    <script src="script.js?v=20261230a"></script>
 </body>
 </html>

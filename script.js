@@ -44,64 +44,160 @@
         fades.forEach(el => el.classList.add('is-in'));
     }
 
-    /* ---------- Configurador: tipo de abertura e cor ---------- */
-    const scene = $('#scene');
-    if (scene) {
-        const tiles = $$('.type-tile');
-        const swatches = $$('.swatch');
-        const desc = $('#typeDesc');
-        const typeName = $('#typeName');
-        const colorName = $('#colorName');
-        const replay = $('#replay');
-        let timers = [];
+    /* ---------- Configurador: janelas, portões e estores ---------- */
+    const config = $('.config');
+    if (config) {
+        const tabs = $$('.cfg-tab', config);
+        const groups = $$('.cfg-group', config);
+        const scenes = $$('.config-stage .scene', config);
+        const players = {};
+        let current = 'janelas';
 
-        const clear = () => {
-            timers.forEach(clearTimeout);
-            timers = [];
-            scene.classList.remove('is-open', 'is-tilt', 'is-swing');
+        const sceneFor = (product) => scenes.find(s => s.dataset.product === product);
+
+        const show = (product, autoplay) => {
+            current = product;
+            tabs.forEach(t => {
+                const on = t.dataset.product === product;
+                t.setAttribute('aria-selected', String(on));
+                t.tabIndex = on ? 0 : -1;
+            });
+            groups.forEach(g => { g.hidden = g.dataset.product !== product; });
+            scenes.forEach(s => { s.hidden = s.dataset.product !== product; });
+            Object.keys(players).forEach(k => { if (k !== product) players[k].stop(); });
+            if (autoplay && players[product]) players[product].play();
         };
-        const at = (ms, fn) => timers.push(setTimeout(fn, ms));
 
-        const play = () => {
-            clear();
-            void scene.offsetWidth;
-            const type = scene.dataset.type;
-            if (type === 'oscilo') {
-                at(300, () => scene.classList.add('is-tilt'));
-                at(1900, () => scene.classList.remove('is-tilt'));
-                at(2700, () => scene.classList.add('is-swing'));
-                at(4500, () => scene.classList.remove('is-swing'));
-            } else {
-                at(300, () => scene.classList.add('is-open'));
-                at(type === 'fixa' ? 2000 : 2900, () => scene.classList.remove('is-open'));
+        tabs.forEach((tab, i) => {
+            tab.addEventListener('click', () => show(tab.dataset.product, true));
+            tab.addEventListener('keydown', (e) => {
+                if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+                const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+                next.focus();
+                show(next.dataset.product, true);
+            });
+        });
+
+        groups.forEach(group => {
+            const product = group.dataset.product;
+            const scene = sceneFor(product);
+            if (!scene) return;
+            const types = $$('.type-tile', group);
+            const swatches = $$('.swatch', group);
+            const desc = $('.type-desc', group);
+            const colorName = $('.js-color-name', group);
+            const replay = $('.js-replay', group);
+            let timers = [];
+            const at = (ms, fn) => timers.push(setTimeout(fn, ms));
+            const stopTimers = () => { timers.forEach(clearTimeout); timers = []; };
+
+            let play;
+            let stop = () => {
+                stopTimers();
+                scene.classList.remove('is-open', 'is-tilt', 'is-swing', 'is-moving');
+            };
+
+            if (product === 'janelas') {
+                play = () => {
+                    stop();
+                    void scene.offsetWidth;
+                    const type = scene.dataset.type;
+                    if (type === 'oscilo') {
+                        at(300, () => scene.classList.add('is-tilt'));
+                        at(1900, () => scene.classList.remove('is-tilt'));
+                        at(2700, () => scene.classList.add('is-swing'));
+                        at(4500, () => scene.classList.remove('is-swing'));
+                    } else {
+                        at(300, () => scene.classList.add('is-open'));
+                        at(type === 'fixa' ? 2000 : 2900, () => scene.classList.remove('is-open'));
+                    }
+                };
+            } else if (product === 'portoes') {
+                // abre, fica aberto um pouco e volta a fechar; o pirilampo pisca enquanto se move
+                play = () => {
+                    stop();
+                    void scene.offsetWidth;
+                    at(150, () => scene.classList.add('is-moving'));
+                    at(400, () => scene.classList.add('is-open'));
+                    at(3000, () => scene.classList.remove('is-moving'));
+                    at(4600, () => scene.classList.add('is-moving'));
+                    at(4700, () => scene.classList.remove('is-open'));
+                    at(7300, () => scene.classList.remove('is-moving'));
+                };
+                const dimW = $('.js-dim-w', scene);
+                types.forEach(t => t.addEventListener('click', () => {
+                    if (dimW && t.dataset.w) dimW.textContent = t.dataset.w;
+                }));
+                const finishes = $$('.finish', group);
+                finishes.forEach(f => f.addEventListener('click', () => {
+                    finishes.forEach(x => x.setAttribute('aria-pressed', String(x === f)));
+                    scene.dataset.finish = f.dataset.finish;
+                }));
+            } else if (product === 'estores') {
+                const range = $('.js-blind-range', group);
+                const posText = $('.js-pos', group);
+                let pos = 0;
+                const label = (v) => v <= 0 ? 'Aberto' : v >= 100 ? 'Fechado' : Math.round(v) + '% fechado';
+                const setPos = (v) => {
+                    pos = v;
+                    scene.style.setProperty('--p', String(v / 100));
+                    if (range) range.value = String(v);
+                    if (posText) posText.textContent = label(v);
+                };
+                const duration = () => (scene.dataset.type === 'motor' ? 3000 : 2600);
+                const move = (v) => {
+                    scene.classList.remove('is-up', 'is-down');
+                    if (v === pos) return;
+                    scene.classList.add(v > pos ? 'is-down' : 'is-up');
+                    setPos(v);
+                    at(duration(), () => scene.classList.remove('is-up', 'is-down'));
+                };
+                stop = () => {
+                    stopTimers();
+                    scene.classList.remove('is-up', 'is-down', 'is-dragging');
+                };
+                play = () => {
+                    stop();
+                    at(300, () => move(100));
+                    at(300 + duration() + 1200, () => move(0));
+                };
+                if (range) {
+                    range.addEventListener('input', () => {
+                        stop();
+                        scene.classList.add('is-dragging');
+                        setPos(Number(range.value));
+                    });
+                    range.addEventListener('change', () => scene.classList.remove('is-dragging'));
+                }
             }
-        };
 
-        tiles.forEach(tile => tile.addEventListener('click', () => {
-            tiles.forEach(t => t.setAttribute('aria-pressed', String(t === tile)));
-            scene.dataset.type = tile.dataset.type;
-            if (desc) desc.textContent = tile.dataset.desc;
-            if (typeName) typeName.textContent = tile.dataset.name;
-            play();
-        }));
+            types.forEach(tile => tile.addEventListener('click', () => {
+                types.forEach(t => t.setAttribute('aria-pressed', String(t === tile)));
+                scene.dataset.type = tile.dataset.type;
+                if (desc) desc.textContent = tile.dataset.desc;
+                play();
+            }));
 
-        swatches.forEach(sw => sw.addEventListener('click', () => {
-            swatches.forEach(s => s.setAttribute('aria-pressed', String(s === sw)));
-            scene.style.setProperty('--frame', sw.dataset.color);
-            scene.dataset.wood = sw.dataset.wood === 'true' ? 'true' : 'false';
-            if (colorName) colorName.textContent = sw.dataset.name;
-        }));
+            swatches.forEach(sw => sw.addEventListener('click', () => {
+                swatches.forEach(s => s.setAttribute('aria-pressed', String(s === sw)));
+                scene.style.setProperty(group.dataset.var || '--frame', sw.dataset.color);
+                scene.dataset.wood = sw.dataset.wood === 'true' ? 'true' : 'false';
+                if (colorName) colorName.textContent = sw.dataset.name;
+            }));
 
-        if (replay) replay.addEventListener('click', play);
+            if (replay) replay.addEventListener('click', play);
+            players[product] = { play: () => play(), stop: () => stop() };
+        });
 
+        // Mostra o primeiro produto a funcionar quando o configurador aparece no ecrã
         if ('IntersectionObserver' in window) {
             const once = new IntersectionObserver(entries => {
                 if (entries[0].isIntersecting) {
-                    play();
+                    if (players[current]) players[current].play();
                     once.disconnect();
                 }
             }, { threshold: 0.5 });
-            once.observe(scene);
+            once.observe($('.config-stage', config));
         }
     }
 
