@@ -2081,6 +2081,12 @@ main {
     font-size: 14px;
 }
 
+.socials {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
 .social {
     display: inline-flex;
     align-items: center;
